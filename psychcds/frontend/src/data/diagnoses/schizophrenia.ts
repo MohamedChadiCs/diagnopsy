@@ -1,0 +1,100 @@
+import { DiagnosisDefinition } from '../../types';
+
+export const SCHIZOPHRENIA_DIAGNOSES: DiagnosisDefinition[] = [
+  {
+    code: '6A20', name: 'Schizophrenia',
+    dsm5Code: '295.90', dsm5Name: 'Schizophrenia',
+    description: 'Persistent psychotic symptoms (≥1 month active phase) including delusions, hallucinations, disorganised speech/behaviour, or negative symptoms, with ≥6 months total.',
+    required: ['auditoryHallucinations', 'delusions'],
+    requiredGroups: [['auditoryHallucinations', 'delusions', 'speechDisorganized']],
+    supporting: [
+      'visualHallucinations', 'tactileHallucinations', 'speechDisorganized', 'thoughtBlocking',
+      'speechTangential', 'socialWithdrawal', 'activityReduced', 'speechMuted', 'memoryImpairment',
+      'concentrationReduced', 'constrictedAffect'
+    ],
+    exclusions: [],
+    softExclusions: ['euphoria'],
+    contradictory: ['euphoria', 'grandiosity'],
+    minRequired: 1, minSupporting: 2, minDurationDays: 30, durationLabel: 'Active phase ≥1 month',
+    minSeverity: 3, severityLabel: 'Severe',
+    differential: ['6A21', '6A23', '6A80'],
+    specifiers: ['First episode', 'Multiple episodes', 'Continuous', 'In partial remission'],
+  },
+  {
+    code: '6A21', name: 'Schizoaffective Disorder',
+    dsm5Code: '295.70', dsm5Name: 'Schizoaffective Disorder',
+    description: 'Uninterrupted illness with concurrent major mood episode and schizophrenia core symptoms, plus ≥2 weeks of delusions/hallucinations without prominent mood features.',
+    required: ['auditoryHallucinations', 'depressedMood'],
+    supporting: [
+      'delusions', 'visualHallucinations', 'grandiosity', 'euphoria', 'speechDisorganized',
+      'thoughtBlocking', 'flightOfIdeas', 'irritability', 'activityReduced'
+    ],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 2, minSupporting: 1, minDurationDays: 30, durationLabel: '≥1 month total',
+    minSeverity: 3, severityLabel: 'Severe',
+    differential: ['6A20', '6A80', '6A70'],
+    specifiers: ['Bipolar type', 'Depressive type'],
+  },
+  {
+    code: '6A22', name: 'Schizotypal Disorder',
+    dsm5Code: '301.22', dsm5Name: 'Schizotypal Personality Disorder',
+    description: 'A pervasive pattern of social/interpersonal deficits, cognitive/perceptual distortions and eccentricities of behaviour. Distinguished from Schizophrenia by absence of sustained psychotic symptoms.',
+    required: ['eccentricBehavior', 'socialWithdrawal'],
+    supporting: [
+      'magicalThinking', 'ideasOfReference', 'suspiciousness', 'constrictedAffect',
+      'paranoidIdeation', 'socialAnxiety', 'speechDisorganized', 'concentrationReduced'
+    ],
+    exclusions: ['auditoryHallucinations', 'delusions'],
+    softExclusions: [],
+    contradictory: [],
+    minRequired: 2, minSupporting: 2, minDurationDays: 365, durationLabel: 'Pervasive pattern ≥1 year',
+    minSeverity: 2, severityLabel: 'Moderate',
+    differential: ['6A20', '6D10', '6B04'],
+    specifiers: [],
+  },
+  {
+    code: '6A23', name: 'Acute and Transient Psychotic Disorder',
+    dsm5Code: '298.8', dsm5Name: 'Brief Psychotic Disorder',
+    description: 'Sudden-onset psychosis within 2 weeks, resolving within 3 months; usually stress-associated.',
+    required: ['delusions'],
+    supporting: ['auditoryHallucinations', 'visualHallucinations', 'speechDisorganized', 'moodSwings', 'aggressiveBehavior'],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 1, minSupporting: 1, minDurationDays: 1, durationLabel: 'Rapid onset; resolves <3 months',
+    minSeverity: 3, severityLabel: 'Severe',
+    differential: ['6A20', '6A21', '6A80'],
+    specifiers: ['With marked stressor', 'Without marked stressor'],
+  },
+  {
+    code: '6A24', name: 'Delusional Disorder',
+    dsm5Code: '297.1', dsm5Name: 'Delusional Disorder',
+    description: 'One or more delusions for ≥1 month. Apart from the delusions, functioning is not markedly impaired and behaviour is not obviously bizarre. Does not meet criteria for Schizophrenia.',
+    required: ['delusions'],
+    supporting: [
+      'paranoidIdeation', 'suspiciousness', 'ideasOfReference', 'irritability',
+      'socialWithdrawal', 'aggressiveBehavior'
+    ],
+    exclusions: ['auditoryHallucinations', 'speechDisorganized'],
+    softExclusions: ['visualHallucinations'],
+    contradictory: [],
+    minRequired: 1, minSupporting: 1, minDurationDays: 30, durationLabel: 'Delusions persist ≥1 month',
+    minSeverity: 2, severityLabel: 'Moderate',
+    differential: ['6A20', '6A23', '6D10'],
+    specifiers: ['Erotomanic type', 'Grandiose type', 'Jealous type', 'Persecutory type', 'Somatic type', 'Mixed type'],
+  },
+  {
+    code: '6A25', name: 'Symptomatic Manifestations of Primary Psychotic Disorders',
+    dsm5Code: '298.9', dsm5Name: 'Unspecified Schizophrenia Spectrum and Other Psychotic Disorder',
+    description: 'Psychotic symptoms that do not meet full criteria for any specific psychotic disorder but cause clinically significant distress or functional impairment.',
+    required: ['delusions'],
+    requiredGroups: [['delusions', 'auditoryHallucinations', 'visualHallucinations']],
+    supporting: ['speechDisorganized', 'socialWithdrawal', 'activityReduced', 'constrictedAffect', 'concentrationReduced'],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 1, minSupporting: 0, minDurationDays: 1, durationLabel: 'Variable',
+    minSeverity: 2, severityLabel: 'Moderate',
+    differential: ['6A20', '6A23', '6A24'],
+    specifiers: [],
+  }
+];
