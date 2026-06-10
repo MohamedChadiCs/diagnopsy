@@ -79,4 +79,164 @@ export const IMPULSE_DISRUPTIVE_DIAGNOSES: DiagnosisDefinition[] = [
     differential: ['6C72', '6B20', '6D10'],
     specifiers: [],
   }
+,
+{
+  code: '6C70',
+  name: 'Impulse control disorder',
+  dsm5Code: 'N/A',
+  dsm5Name: 'Disruptive, Impulse-Control, and Conduct Disorders',
+  description: 'Failure to resist an impulse, drive, or urge to perform an act that is rewarding despite harm.',
+  required: [
+    'impulseControlProblem'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 0,
+  durationLabel: 'Variable',
+  minSeverity: 1,
+  severityLabel: 'Variable',
+  differential: [],
+  specifiers: []
+},
+{
+  code: '6C70.0',
+  name: 'Pyromania',
+  dsm5Code: '312.33',
+  dsm5Name: 'Pyromania',
+  description: 'Multiple acts of, or attempts at, setting fire to property without apparent motive.',
+  required: [
+    'fireSetting'
+  ],
+  supporting: [
+    'preoccupationWithFire',
+    'tensionBeforeAct'
+  ],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 1,
+  minDurationDays: 0,
+  durationLabel: 'Multiple episodes',
+  minSeverity: 2,
+  severityLabel: 'Moderate',
+  differential: [],
+  specifiers: []
+},
+{
+  code: '6C70.1',
+  name: 'Kleptomania',
+  dsm5Code: '312.32',
+  dsm5Name: 'Kleptomania',
+  description: 'Recurrent failure to resist impulses to steal objects that are not needed.',
+  required: [
+    'stealing'
+  ],
+  supporting: [
+    'tensionBeforeAct',
+    'guiltAfterAct'
+  ],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 1,
+  minDurationDays: 0,
+  durationLabel: 'Recurrent',
+  minSeverity: 2,
+  severityLabel: 'Moderate',
+  differential: [],
+  specifiers: []
+},
+{
+  code: '6C70.2',
+  name: 'Compulsive sexual behaviour disorder',
+  dsm5Code: 'N/A',
+  dsm5Name: 'Compulsive sexual behaviour disorder',
+  description: 'Persistent pattern of failure to control intense, repetitive sexual impulses or urges.',
+  required: [
+    'compulsiveSexualBehavior'
+  ],
+  supporting: [
+    'neglectOfOtherActivities',
+    'distressAboutBehavior'
+  ],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 1,
+  minDurationDays: 180,
+  durationLabel: '≥6 months',
+  minSeverity: 2,
+  severityLabel: 'Moderate',
+  differential: [],
+  specifiers: []
+},
+{
+  code: '6C71',
+  name: 'Intermittent explosive disorder',
+  dsm5Code: '312.34',
+  dsm5Name: 'Intermittent Explosive Disorder',
+  description: 'Repeated, brief episodes of verbal or physical aggression grossly out of proportion to provocation.',
+  required: [
+    'aggressiveOutbursts'
+  ],
+  supporting: [
+    'distressAboutBehavior',
+    'rapidOnsetOutbursts'
+  ],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 1,
+  minDurationDays: 0,
+  durationLabel: 'Recurrent',
+  minSeverity: 2,
+  severityLabel: 'Moderate',
+  differential: [],
+  specifiers: []
+},
+{
+  code: '6C7Y',
+  name: 'Other specified impulse control disorder',
+  dsm5Code: '312.89',
+  dsm5Name: 'Other Specified Disruptive, Impulse-Control, and Conduct Disorder',
+  description: 'Symptoms of an impulse control disorder that cause distress but do not meet full criteria.',
+  required: [
+    'impulseControlProblem'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 0,
+  durationLabel: 'Variable',
+  minSeverity: 1,
+  severityLabel: 'Variable',
+  differential: [],
+  specifiers: []
+},
+{
+  code: '6C7Z',
+  name: 'Impulse control disorder, unspecified',
+  dsm5Code: '312.9',
+  dsm5Name: 'Unspecified Disruptive, Impulse-Control, and Conduct Disorder',
+  description: 'Symptoms of an impulse control disorder that cause distress but do not meet full criteria, reason unspecified.',
+  required: [
+    'impulseControlProblem'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 0,
+  durationLabel: 'Variable',
+  minSeverity: 1,
+  severityLabel: 'Variable',
+  differential: [],
+  specifiers: []
+}
 ];
