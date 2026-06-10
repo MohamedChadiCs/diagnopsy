@@ -105,4 +105,44 @@ export const ANXIETY_DIAGNOSES: DiagnosisDefinition[] = [
     differential: ['6B04', '6A02', '6A00'],
     specifiers: [],
   }
+,
+  {
+    code: '6B03', name: 'Specific Phobia',
+    dsm5Code: 'N/A', dsm5Name: 'N/A',
+    description: 'Marked and excessive fear or anxiety reliably provoked by a specific object or situation (e.g., flying, heights, animals, blood-injection-injury, specific situations) that is actively avoided or endured with intense anxiety, causing significant functional impairment.',
+    required: ["fearOfSpecificStimulus","avoidanceBehaviour"],
+    supporting: ["panicLikeReactionsToStimulus","anticipatoryAnxiety","reassuranceSeeking"],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 2, minSupporting: 1, minDurationDays: 180, durationLabel: '≥6 months',
+    minSeverity: 2, severityLabel: 'Moderate',
+    differential: ["6B04","6B02"],
+    specifiers: ["Mild","Severe","Animal type","Natural environment type","Blood-injection-injury type","Situational type","Other type"]
+  },
+  {
+    code: '6B0Y', name: 'Other Specified Anxiety Disorder',
+    dsm5Code: 'N/A', dsm5Name: 'N/A',
+    description: 'Anxiety disorder with significant anxiety symptoms that cause distress or functional impairment but do not meet full criteria for a specific anxiety disorder category; the clinician specifies the reason.',
+    required: ["anxietySymptoms"],
+    supporting: ["avoidance","functionalImpairment"],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 1, minSupporting: 1, minDurationDays: 30, durationLabel: 'Clinically significant duration',
+    minSeverity: 1, severityLabel: 'Mild to Moderate',
+    differential: ["6B00"],
+    specifiers: []
+  },
+  {
+    code: '6B0Z', name: 'Anxiety Disorder, Unspecified',
+    dsm5Code: 'N/A', dsm5Name: 'N/A',
+    description: 'Anxiety disorder where insufficient information is available to make a more specific diagnosis.',
+    required: ["anxietySymptoms"],
+    supporting: [],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 1, minSupporting: 0, minDurationDays: 14, durationLabel: 'Variable',
+    minSeverity: 2, severityLabel: 'Moderate',
+    differential: ["6B00"],
+    specifiers: []
+  }
 ];

@@ -128,11 +128,30 @@ export async function generatePDFReport(data: ReportData, res: Response): Promis
   y += 20;
 
   const presentSymptoms: Array<[string, { present: boolean; severity: number; duration: string; frequency: string; notes: string }]> = [];
-  if (assessment.symptoms) {
-    for (const [key, val] of (assessment.symptoms as Map<string, { present: boolean; severity: number; duration: string; frequency: string; notes: string }>).entries()) {
-      if (val.present) {
-        presentSymptoms.push([key, val]);
+  
+  const anyAssessment = assessment as any;
+  if (anyAssessment.symptoms) {
+    for (const [key, val] of Object.entries(anyAssessment.symptoms)) {
+      const v = val as any;
+      if (v.present) {
+        presentSymptoms.push([key, v]);
       }
+    }
+  } else {
+    const traverse = (o: any, prefix = '') => {
+      if (!o || typeof o !== 'object') return;
+      if ('present' in o && 'severity' in o) {
+        if (o.present) presentSymptoms.push([prefix, o]);
+        return;
+      }
+      for (const k of Object.keys(o)) {
+        if (k === '_id') continue;
+        traverse(o[k], prefix ? `${prefix}::${k}` : k);
+      }
+    };
+    const modularKeys = ['mood', 'anxiety', 'sleep', 'appetite', 'psychotic', 'ocd', 'speech', 'thoughtProcess', 'cognition', 'behavior', 'neurodevelopmental', 'dissociative'];
+    for (const key of modularKeys) {
+      if (anyAssessment[key]) traverse(anyAssessment[key], key);
     }
   }
 

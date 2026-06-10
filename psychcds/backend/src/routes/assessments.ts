@@ -104,14 +104,17 @@ router.patch('/:id', async (req: AuthRequest, res: Response): Promise<void> => {
     }
 
     const allowed = [
-      'sessionDate', 'chiefComplaint', 'symptoms', 'functionalImpairment',
+      'sessionDate', 'chiefComplaint', 'mood', 'anxiety', 'sleep', 'appetite',
+      'psychotic', 'ocd', 'speech', 'thoughtProcess', 'cognition', 'behavior',
+      'risk', 'substanceUse', 'functional', 'trauma', 'familyHistory',
+      'clinicalNotes', 'neurodevelopmental', 'dissociative',
       'diagnosticResults', 'confirmedDiagnosis', 'medications',
-      'followUpRecommendations', 'followUpDate', 'clinicalNotes', 'status',
+      'followUpRecommendations', 'followUpDate', 'status', 'riskLevel'
     ];
 
     allowed.forEach((k) => {
       if (req.body[k] !== undefined) {
-        (assessment as Record<string, unknown>)[k] = req.body[k];
+        (assessment as any)[k] = req.body[k];
       }
     });
 
@@ -154,13 +157,13 @@ router.post('/:id/run-engine', async (req: AuthRequest, res: Response): Promise<
     }
 
     const symptomsObj: Record<string, { present: boolean; severity: number }> = {};
-    if (assessment.symptoms) {
-      for (const [key, val] of assessment.symptoms.entries()) {
-        symptomsObj[key] = { present: val.present, severity: val.severity };
+    if ((assessment as any).symptoms) {
+      for (const [key, val] of Object.entries((assessment as any).symptoms)) {
+        symptomsObj[key] = { present: (val as any).present, severity: (val as any).severity };
       }
     }
 
-    const results = diagnosticEngine.run(symptomsObj);
+    const results = runDiagnosticEngine(symptomsObj);
     assessment.diagnosticResults = results;
     await assessment.save();
 
@@ -209,7 +212,7 @@ router.get('/patient/:patientId/progress', async (req: AuthRequest, res: Respons
       psychiatrist: req.user!.id,
     })
       .sort({ sessionDate: 1 })
-      .select('sessionDate symptoms confirmedDiagnosis riskLevel sessionNumber')
+      .select('-patient -psychiatrist -createdAt -updatedAt -__v')
       .lean();
 
     if (!assessments.length) {
@@ -217,20 +220,39 @@ router.get('/patient/:patientId/progress', async (req: AuthRequest, res: Respons
       return;
     }
 
-    // Extract symptom trends
-    const allSymptoms = new Set<string>();
-    assessments.forEach((a) => {
-      if (a.symptoms) {
-        Object.keys(a.symptoms).forEach((k) => allSymptoms.add(k));
+    const extractSymptoms = (obj: any): Record<string, number> => {
+      const syms: Record<string, number> = {};
+      const traverse = (o: any, prefix = '') => {
+        if (!o || typeof o !== 'object') return;
+        if ('present' in o && 'severity' in o) {
+          if (o.present) {
+            syms[prefix] = Number(o.severity) || 0;
+          }
+          return;
+        }
+        for (const k of Object.keys(o)) {
+          if (k === '_id') continue;
+          traverse(o[k], prefix ? `${prefix}.${k}` : k);
+        }
+      };
+      
+      const modularKeys = ['mood', 'anxiety', 'sleep', 'appetite', 'psychotic', 'ocd', 'speech', 'thoughtProcess', 'cognition', 'behavior', 'neurodevelopmental', 'dissociative'];
+      for (const key of modularKeys) {
+        if (obj[key]) traverse(obj[key], key);
       }
+      return syms;
+    };
+
+    const allSymptoms = new Set<string>();
+    const sessionSyms = assessments.map(a => {
+      const s = extractSymptoms(a);
+      Object.keys(s).forEach(k => allSymptoms.add(k));
+      return s;
     });
 
     const symptomTrends: Record<string, number[]> = {};
-    allSymptoms.forEach((sym) => {
-      symptomTrends[sym] = assessments.map((a) => {
-        const symData = a.symptoms ? (a.symptoms as Record<string, { present: boolean; severity: number }>)[sym] : null;
-        return symData?.present ? symData.severity : 0;
-      });
+    allSymptoms.forEach(sym => {
+      symptomTrends[sym] = sessionSyms.map(s => s[sym] || 0);
     });
 
     const sessions = assessments.map((a) => ({

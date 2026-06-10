@@ -18,7 +18,7 @@ router.post('/run', (req: AuthRequest, res: Response): void => {
     if (!symptoms || typeof symptoms !== 'object') {
       res.status(400).json({ error: 'Symptoms object required' }); return;
     }
-    const results = diagnosticEngine.run(symptoms);
+    const results = runDiagnosticEngine(symptoms);
     res.json({ results, count: results.length });
   } catch {
     res.status(500).json({ error: 'Diagnostic engine failed' });
@@ -27,7 +27,7 @@ router.post('/run', (req: AuthRequest, res: Response): void => {
 
 // GET /api/diagnostics/icd11/:code — specific rule
 router.get('/icd11/:code', (req: Request, res: Response): void => {
-  const diag = diagnosticEngine.getDiagnosis(req.params.code);
+  const diag = ICD11_DATABASE.find(d => d.code === req.params.code);
   if (!diag) { res.status(404).json({ error: 'Code not found' }); return; }
   res.json(diag);
 });

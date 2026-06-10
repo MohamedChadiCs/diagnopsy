@@ -83,4 +83,44 @@ export const TRAUMA_DIAGNOSES: DiagnosisDefinition[] = [
     differential: ['6A70', '6B42', '6B00'],
     specifiers: [],
   }
+,
+  {
+    code: '6B45', name: 'Complex PTSD',
+    dsm5Code: 'N/A', dsm5Name: 'N/A',
+    description: 'Arises from prolonged or repeated traumatic events from which escape is difficult or impossible (e.g., childhood abuse, domestic violence, torture). Includes PTSD features plus severe disturbances in self-organisation (affect dysregulation, negative self-concept, and disturbances in relationships).',
+    required: ["pTSDSymptoms","affectDysregulation","negativeSelfConcept"],
+    supporting: ["interpersonalDifficulties","dissociation","suicidalBehaviour","chronicShameGuilt","reExperiencing"],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 3, minSupporting: 2, minDurationDays: 30, durationLabel: '≥1 month; prolonged trauma history',
+    minSeverity: 3, severityLabel: 'Severe',
+    differential: ["6B41","6D10"],
+    specifiers: ["Severe","With prominent dissociation","With suicidal behaviour"]
+  },
+  {
+    code: '6B4Y', name: 'Other Specified Stress-Related Disorder',
+    dsm5Code: 'N/A', dsm5Name: 'N/A',
+    description: 'Stress-related disorder with significant symptoms caused by traumatic or stressful events that do not meet full criteria for any specific stress-related disorder.',
+    required: ["traumaticOrStressfulEvent","psychologicalDistressSymptoms"],
+    supporting: ["functionalImpairment"],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 2, minSupporting: 0, minDurationDays: 0, durationLabel: 'Variable',
+    minSeverity: 1, severityLabel: 'Mild to Moderate',
+    differential: ["6B41"],
+    specifiers: []
+  },
+  {
+    code: '6B4Z', name: 'Stress-Related Disorder, Unspecified',
+    dsm5Code: 'N/A', dsm5Name: 'N/A',
+    description: 'Stress- or trauma-related disorder where insufficient information is available to make a specific diagnosis.',
+    required: ["traumaOrStressExposure","significantSymptoms"],
+    supporting: [],
+    exclusions: [],
+    contradictory: [],
+    minRequired: 2, minSupporting: 0, minDurationDays: 0, durationLabel: 'Variable',
+    minSeverity: 2, severityLabel: 'Moderate',
+    differential: ["6B41"],
+    specifiers: []
+  }
 ];

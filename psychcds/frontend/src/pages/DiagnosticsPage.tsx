@@ -275,12 +275,13 @@ export default function DiagnosticsPage() {
   const presentCount = diagnosticResults.length > 0 ? diagnosticResults[0].matchedRequired.length + diagnosticResults[0].matchedSupporting.length : 0;
 
   async function handleRunEngine() {
-    let results = diagnosticResults;
-    if (currentAssessment) {
-      try { const { data } = await assessmentApi.runEngine(currentAssessment._id); results = data.diagnosticResults; }
-      catch { results = runDiagnosticEngine(getAssessmentPayload() as any); }
-    } else { results = runDiagnosticEngine(getAssessmentPayload() as any); }
+    const payload = getAssessmentPayload();
+    const results = runDiagnosticEngine(payload as any);
     setDiagnosticResults(results);
+    if (currentAssessment) {
+      try { await assessmentApi.update(currentAssessment._id, { ...payload, diagnosticResults: results }); }
+      catch { /* fallback to local */ }
+    }
     setEngineRan(true);
   }
 

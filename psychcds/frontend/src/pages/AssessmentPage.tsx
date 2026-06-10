@@ -61,16 +61,10 @@ export default function AssessmentPage() {
     setRunningEngine(true);
     try {
       const payload = getAssessmentPayload();
+      const results = runDiagnosticEngine(payload as any);
+      setDiagnosticResults(results);
       if (currentAssessment) {
-        await assessmentApi.update(currentAssessment._id, payload);
-        try {
-          const { data } = await assessmentApi.runEngine(currentAssessment._id);
-          setDiagnosticResults(data.diagnosticResults);
-        } catch {
-          setDiagnosticResults(runDiagnosticEngine(payload as any));
-        }
-      } else {
-        setDiagnosticResults(runDiagnosticEngine(payload as any));
+        await assessmentApi.update(currentAssessment._id, { ...payload, diagnosticResults: results });
       }
       setEngineRan(true);
       navigate('/diagnostics');
