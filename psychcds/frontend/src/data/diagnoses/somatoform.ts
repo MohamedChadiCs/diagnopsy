@@ -76,9 +76,8 @@ export const SOMATOFORM_DIAGNOSES: DiagnosisDefinition[] = [
     minRequired: 1, minSupporting: 0, minDurationDays: 30, durationLabel: 'Recurrent pattern',
     minSeverity: 3, severityLabel: 'Severe',
     differential: ['6B20', '6C20'],
-  }
-,
-{
+  },
+  {
   code: '6C00',
   name: 'Bodily distress disorder',
   dsm5Code: '300.82',
@@ -120,7 +119,7 @@ export const SOMATOFORM_DIAGNOSES: DiagnosisDefinition[] = [
     'With predominant pain'
   ]
 },
-{
+  {
   code: '6C01',
   name: 'Body integrity dysphoria',
   dsm5Code: 'N/A',
@@ -149,7 +148,7 @@ export const SOMATOFORM_DIAGNOSES: DiagnosisDefinition[] = [
   ],
   specifiers: []
 },
-{
+  {
   code: '6C0Z',
   name: 'Bodily distress disorder, unspecified',
   dsm5Code: '300.82',
@@ -157,6 +156,81 @@ export const SOMATOFORM_DIAGNOSES: DiagnosisDefinition[] = [
   description: 'Distressing somatic symptoms that do not meet full criteria for any specific bodily distress disorder.',
   required: [
     'somatic'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 0,
+  durationLabel: 'Variable',
+  minSeverity: 1,
+  severityLabel: 'Variable',
+  differential: [],
+  specifiers: []
+},
+  {
+  code: '6D30',
+  name: 'Factitious disorder imposed on self',
+  dsm5Code: '300.19',
+  dsm5Name: 'Factitious Disorder Imposed on Self',
+  description: 'Falsification of physical or psychological signs or symptoms, or induction of injury or disease, associated with identified deception.',
+  required: [
+    'facticiousSymptoms'
+  ],
+  supporting: [],
+  exclusions: [
+    'malingering'
+  ],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 0,
+  durationLabel: 'Variable',
+  minSeverity: 2,
+  severityLabel: 'Moderate',
+  differential: [
+    '6C20'
+  ],
+  specifiers: [
+    'Single episode',
+    'Recurrent episodes'
+  ]
+},
+  {
+  code: '6D31',
+  name: 'Factitious disorder imposed on another',
+  dsm5Code: '300.19',
+  dsm5Name: 'Factitious Disorder Imposed on Another',
+  description: 'Falsification of signs or symptoms in another person.',
+  required: [
+    'facticiousSymptomsInAnother'
+  ],
+  supporting: [],
+  exclusions: [
+    'malingering'
+  ],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 0,
+  durationLabel: 'Variable',
+  minSeverity: 3,
+  severityLabel: 'Severe',
+  differential: [],
+  specifiers: [
+    'Single episode',
+    'Recurrent episodes'
+  ]
+},
+  {
+  code: '6D3Z',
+  name: 'Factitious disorders, unspecified',
+  dsm5Code: '300.19',
+  dsm5Name: 'Factitious Disorder, Unspecified',
+  description: 'Factitious disorder not meeting full criteria.',
+  required: [
+    'facticiousSymptoms'
   ],
   supporting: [],
   exclusions: [],

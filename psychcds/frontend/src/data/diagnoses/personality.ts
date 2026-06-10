@@ -134,5 +134,89 @@ export const PERSONALITY_DIAGNOSES: DiagnosisDefinition[] = [
     minRequired: 2, minSupporting: 2, minDurationDays: 365, durationLabel: 'Grief exceeding 12 months',
     minSeverity: 2, severityLabel: 'Moderate',
     differential: ['6A70', '6B41', '6A73'],
-  }
+  },
+  {
+  code: '6D10.0',
+  name: 'Mild personality disorder',
+  dsm5Code: 'N/A',
+  dsm5Name: 'Mild Personality Disorder',
+  description: 'Personality disorder of mild severity.',
+  required: [
+    'selfDysfunction'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 730,
+  durationLabel: '≥2 years',
+  minSeverity: 1,
+  severityLabel: 'Mild',
+  differential: [],
+  specifiers: []
+},
+  {
+  code: '6D10.1',
+  name: 'Moderate personality disorder',
+  dsm5Code: 'N/A',
+  dsm5Name: 'Moderate Personality Disorder',
+  description: 'Personality disorder of moderate severity.',
+  required: [
+    'selfDysfunction'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 730,
+  durationLabel: '≥2 years',
+  minSeverity: 2,
+  severityLabel: 'Moderate',
+  differential: [],
+  specifiers: []
+},
+  {
+  code: '6D10.2',
+  name: 'Severe personality disorder',
+  dsm5Code: 'N/A',
+  dsm5Name: 'Severe Personality Disorder',
+  description: 'Personality disorder of severe severity.',
+  required: [
+    'selfDysfunction'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 730,
+  durationLabel: '≥2 years',
+  minSeverity: 3,
+  severityLabel: 'Severe',
+  differential: [],
+  specifiers: []
+},
+  {
+  code: '6D10.Z',
+  name: 'Personality disorder, unspecified severity',
+  dsm5Code: 'N/A',
+  dsm5Name: 'Unspecified Personality Disorder',
+  description: 'Personality disorder of unspecified severity.',
+  required: [
+    'selfDysfunction'
+  ],
+  supporting: [],
+  exclusions: [],
+  contradictory: [],
+  minRequired: 1,
+  minSupporting: 0,
+  minDurationDays: 730,
+  durationLabel: '≥2 years',
+  minSeverity: 1,
+  severityLabel: 'Variable',
+  differential: [],
+  specifiers: []
+}
 ];

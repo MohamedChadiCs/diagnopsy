@@ -96,8 +96,7 @@ export const SCHIZOPHRENIA_DIAGNOSES: DiagnosisDefinition[] = [
     minSeverity: 2, severityLabel: 'Moderate',
     differential: ['6A20', '6A23', '6A24'],
     specifiers: [],
-  }
-,
+  },
   {
     code: '6A20.0', name: 'Schizoaffective Disorder – Depressive Type',
     dsm5Code: 'N/A', dsm5Name: 'N/A',

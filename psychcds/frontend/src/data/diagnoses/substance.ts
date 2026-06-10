@@ -2,19 +2,6 @@ import { DiagnosisDefinition } from '../../types';
 
 export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   {
-    code: '6C90', name: 'Alcohol Use Disorder',
-    dsm5Code: '303.90', dsm5Name: 'Alcohol Use Disorder',
-    description: 'A problematic pattern of alcohol use leading to clinically significant impairment or distress. Includes loss of control, increasing priority given to alcohol, and physiological features (tolerance/withdrawal).',
-    required: ['alcoholCurrent'],
-    supporting: ['difficultyFallingAsleep', 'aggressiveBehavior', 'memoryImpairment', 'concentrationReduced', 'irritability', 'restlessness', 'depressedMood', 'socialWithdrawal', 'functionalWorkImpaired'],
-    exclusions: [],
-    contradictory: [],
-    minRequired: 1, minSupporting: 2, minDurationDays: 365, durationLabel: 'Pattern ≥12 months',
-    minSeverity: 2, severityLabel: 'Moderate',
-    differential: ['6A70', '6B00', '6D10'],
-    specifiers: ['Mild', 'Moderate', 'Severe', 'In early remission', 'In sustained remission'],
-  },
-  {
     code: '6C40', name: 'Alcohol-Induced Psychotic Disorder',
     dsm5Code: '291.9', dsm5Name: 'Alcohol-Induced Psychotic Disorder',
     description: 'Prominent hallucinations or delusions developing during or soon after alcohol intoxication or withdrawal.',
@@ -25,32 +12,6 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
     minRequired: 2, minSupporting: 0, minDurationDays: 1, durationLabel: 'Substance-induced, transient',
     minSeverity: 3, severityLabel: 'Severe',
     differential: ['6A20', '6C90'],
-  },
-  {
-    code: '6C91', name: 'Cannabis Use Disorder',
-    dsm5Code: '304.30', dsm5Name: 'Cannabis Use Disorder',
-    description: 'A problematic pattern of cannabis use leading to clinically significant impairment or distress.',
-    required: ['cannabisCurrent'],
-    supporting: ['concentrationReduced', 'memoryImpairment', 'activityReduced', 'socialWithdrawal', 'depressedMood', 'excessiveWorry'],
-    exclusions: [],
-    contradictory: [],
-    minRequired: 1, minSupporting: 2, minDurationDays: 365, durationLabel: 'Pattern ≥12 months',
-    minSeverity: 2, severityLabel: 'Moderate',
-    differential: ['6C90', '6A70'],
-    specifiers: ['Mild', 'Moderate', 'Severe', 'In early remission', 'In sustained remission'],
-  },
-  {
-    code: '6C92', name: 'Opioid Use Disorder',
-    dsm5Code: '304.00', dsm5Name: 'Opioid Use Disorder',
-    description: 'A problematic pattern of opioid use leading to clinically significant impairment or distress.',
-    required: ['opioidsCurrent'],
-    supporting: ['activityReduced', 'socialWithdrawal', 'memoryImpairment', 'concentrationReduced', 'depressedMood', 'difficultyFallingAsleep'],
-    exclusions: [],
-    contradictory: [],
-    minRequired: 1, minSupporting: 2, minDurationDays: 365, durationLabel: 'Pattern ≥12 months',
-    minSeverity: 2, severityLabel: 'Moderate',
-    differential: ['6C90', '6A70'],
-    specifiers: ['Mild', 'Moderate', 'Severe', 'In early remission', 'In sustained remission', 'On maintenance therapy'],
   },
   {
     code: '6C93', name: 'Stimulant Use Disorder (Cocaine)',
@@ -167,30 +128,8 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
     minSeverity: 2, severityLabel: 'Moderate',
     differential: ['6A80', '6C95'],
     specifiers: ['Episodic', 'Persistent', 'In early remission', 'In sustained remission'],
-  }
-,
-{
-  code: '6C20',
-  name: 'Disorder due to substance use',
-  dsm5Code: 'N/A',
-  dsm5Name: 'Substance-Related Disorders',
-  description: 'A range of disorders resulting from the use of psychoactive substances.',
-  required: [
-    'substanceUse'
-  ],
-  supporting: [],
-  exclusions: [],
-  contradictory: [],
-  minRequired: 1,
-  minSupporting: 0,
-  minDurationDays: 0,
-  durationLabel: 'Variable',
-  minSeverity: 1,
-  severityLabel: 'Variable',
-  differential: [],
-  specifiers: []
-},
-{
+  },
+  {
   code: '6C20.0',
   name: 'Alcohol dependence',
   dsm5Code: '303.90',
@@ -223,7 +162,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
     'In sustained remission'
   ]
 },
-{
+  {
   code: '6C20.1',
   name: 'Harmful pattern of alcohol use',
   dsm5Code: '303.90',
@@ -251,7 +190,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   ],
   specifiers: []
 },
-{
+  {
   code: '6C20.2',
   name: 'Alcohol intoxication',
   dsm5Code: '291.89',
@@ -275,7 +214,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C20.3',
   name: 'Alcohol withdrawal',
   dsm5Code: '291.81',
@@ -301,70 +240,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
-  code: '6C21',
-  name: 'Cannabis-related disorder',
-  dsm5Code: '304.30',
-  dsm5Name: 'Cannabis-Related Disorders',
-  description: 'Disorders resulting from the use of cannabis.',
-  required: [
-    'cannabisCurrent'
-  ],
-  supporting: [],
-  exclusions: [],
-  contradictory: [],
-  minRequired: 1,
-  minSupporting: 0,
-  minDurationDays: 0,
-  durationLabel: 'Variable',
-  minSeverity: 1,
-  severityLabel: 'Variable',
-  differential: [],
-  specifiers: []
-},
-{
-  code: '6C22',
-  name: 'Synthetic cannabinoid-related disorder',
-  dsm5Code: '304.30',
-  dsm5Name: 'Other Hallucinogen Use Disorder',
-  description: 'Disorders resulting from the use of synthetic cannabinoids.',
-  required: [
-    'cannabisCurrent'
-  ],
-  supporting: [],
-  exclusions: [],
-  contradictory: [],
-  minRequired: 1,
-  minSupporting: 0,
-  minDurationDays: 0,
-  durationLabel: 'Variable',
-  minSeverity: 1,
-  severityLabel: 'Variable',
-  differential: [],
-  specifiers: []
-},
-{
-  code: '6C23',
-  name: 'Opioid-related disorder',
-  dsm5Code: '304.00',
-  dsm5Name: 'Opioid-Related Disorders',
-  description: 'Disorders resulting from the use of opioids.',
-  required: [
-    'opioidsCurrent'
-  ],
-  supporting: [],
-  exclusions: [],
-  contradictory: [],
-  minRequired: 1,
-  minSupporting: 0,
-  minDurationDays: 0,
-  durationLabel: 'Variable',
-  minSeverity: 1,
-  severityLabel: 'Variable',
-  differential: [],
-  specifiers: []
-},
-{
+  {
   code: '6C24',
   name: 'Sedative or hypnotic-related disorder',
   dsm5Code: '304.10',
@@ -384,9 +260,8 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   severityLabel: 'Variable',
   differential: [],
   specifiers: []
-}
-,
-{
+},
+  {
   code: '6C25',
   name: 'Cocaine-related disorder',
   dsm5Code: '304.20',
@@ -407,7 +282,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C26',
   name: 'Stimulant-related disorder',
   dsm5Code: '304.40',
@@ -428,7 +303,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C27',
   name: 'Caffeine-related disorder',
   dsm5Code: 'N/A',
@@ -449,7 +324,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C28',
   name: 'Hallucinogen-related disorder',
   dsm5Code: '304.50',
@@ -470,7 +345,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C29',
   name: 'Nicotine-related disorder',
   dsm5Code: '305.1',
@@ -491,7 +366,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C2A',
   name: 'Volatile inhalant-related disorder',
   dsm5Code: '304.60',
@@ -512,7 +387,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C2B',
   name: 'MDMA-related disorder',
   dsm5Code: '304.40',
@@ -533,7 +408,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C2C',
   name: 'Dissociative drug-related disorder',
   dsm5Code: '304.90',
@@ -554,7 +429,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C2D',
   name: 'Multiple specified substances',
   dsm5Code: '304.90',
@@ -575,7 +450,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C2E',
   name: 'Other specified psychoactive substance',
   dsm5Code: '304.90',
@@ -595,43 +470,8 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   severityLabel: 'Variable',
   differential: [],
   specifiers: []
-}
-,
-{
-  code: '6C40',
-  name: 'Gambling disorder',
-  dsm5Code: '312.31',
-  dsm5Name: 'Gambling Disorder',
-  description: 'Persistent and recurrent problematic gambling behaviour leading to clinically significant impairment or distress.',
-  required: [
-    'gamblingProblematic'
-  ],
-  supporting: [
-    'gamblingLossOfControl',
-    'gamblingFinancialProblems',
-    'gamblingRelationshipProblems',
-    'restlessness',
-    'irritability',
-    'depressedMood',
-    'excessiveWorry'
-  ],
-  exclusions: [],
-  contradictory: [],
-  minRequired: 1,
-  minSupporting: 2,
-  minDurationDays: 365,
-  durationLabel: 'Pattern ≥12 months',
-  minSeverity: 2,
-  severityLabel: 'Moderate',
-  differential: [
-    '6A80'
-  ],
-  specifiers: [
-    'Predominantly online',
-    'Predominantly offline'
-  ]
 },
-{
+  {
   code: '6C50',
   name: 'Gaming disorder',
   dsm5Code: 'N/A',
@@ -664,7 +504,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
     'Predominantly offline'
   ]
 },
-{
+  {
   code: '6C51',
   name: 'Hazardous gaming',
   dsm5Code: 'N/A',
@@ -685,7 +525,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C5Y',
   name: 'Other specified disorder due to addictive behaviours',
   dsm5Code: 'N/A',
@@ -706,7 +546,7 @@ export const SUBSTANCE_DIAGNOSES: DiagnosisDefinition[] = [
   differential: [],
   specifiers: []
 },
-{
+  {
   code: '6C5Z',
   name: 'Disorder due to addictive behaviours, unspecified',
   dsm5Code: 'N/A',

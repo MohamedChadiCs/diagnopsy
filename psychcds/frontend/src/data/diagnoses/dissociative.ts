@@ -51,8 +51,7 @@ export const DISSOCIATIVE_DIAGNOSES: DiagnosisDefinition[] = [
     minRequired: 1, minSupporting: 0, minDurationDays: 30, durationLabel: 'Recurrent episodes',
     minSeverity: 2, severityLabel: 'Moderate',
     differential: ['6B64', '6B65', '6A20'],
-  }
-,
+  },
   {
     code: '6B60', name: 'Somatic Symptom Disorder',
     dsm5Code: 'N/A', dsm5Name: 'N/A',
