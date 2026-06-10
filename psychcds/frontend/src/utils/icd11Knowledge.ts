@@ -2438,6 +2438,4694 @@ export const ICD11_KNOWLEDGE_BASE: ICD11KnowledgeEntry[] = [
     relatedDisorders: ["6B65","6B60"],
     references: ["ICD-11 MMS 2024"]
   }
+,
+  {
+  icdCode: "6B80",
+  disorderName: "Anorexia nervosa",
+  category: "Feeding or eating disorders",
+  description: "Characterised by significantly low body weight for the individual’s height, age and developmental stage that is not due to another medical condition or to the unavailability of food. A commonly associated feature is an intense fear of gaining weight or becoming fat.",
+  essentialFeatures: [
+    "Significantly low body weight",
+    "Persistent pattern of restrictive eating or other behaviours to prevent weight gain",
+    "Distorted body image or undue influence of body weight on self-evaluation"
+  ],
+  boundaryWithNormality: "Dieting or fasting for religious/cultural reasons is not a disorder unless it meets the full criteria for AN and causes significant impairment.",
+  diagnosticRequirements: {
+    required: [
+      "Significantly low body weight",
+      "Restrictive eating pattern"
+    ],
+    supporting: [
+      "Fear of weight gain",
+      "Body image distortion",
+      "Amenorrhea",
+      "Hypothermia",
+      "Bradycardia"
+    ],
+    exclusions: [
+      "Weight loss primarily due to a medical condition"
+    ],
+    minRequired: 2,
+    minSupporting: 1,
+    minDurationDays: 90,
+    durationLabel: "Persistent pattern",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6B83",
+      name: "Avoidant-restrictive food intake disorder",
+      distinction: "No fear of weight gain or body image distortion in ARFID"
+    },
+    {
+      code: "6B81",
+      name: "Bulimia nervosa",
+      distinction: "BN involves recurrent binge eating and does not require significantly low weight"
+    }
+  ],
+  associatedFeatures: [
+    "Depressed mood",
+    "Obsessive-compulsive features related to food",
+    "Perfectionism",
+    "Social withdrawal"
+  ],
+  severitySpecifiers: [
+    {
+      level: "Mild",
+      description: "BMI ≥ 17"
+    },
+    {
+      level: "Moderate",
+      description: "BMI 16–16.99"
+    },
+    {
+      level: "Severe",
+      description: "BMI < 16"
+    }
+  ],
+  courseSpecifiers: [
+    "Restricting pattern",
+    "Binge-eating/purging pattern"
+  ],
+  developmentalPresentation: "Onset typically in adolescence. Younger children may present with failure to make expected weight gain rather than weight loss.",
+  culturalConsiderations: "Fear of fatness may not be articulated in all cultures; somatic complaints or fear of stomach upset may be presented instead.",
+  genderRelatedFeatures: "Much more common in females.",
+  ageRelatedFeatures: "Rare onset after age 40.",
+  functionalImpact: "Significant impairment in social, occupational, and physical functioning. High mortality rate.",
+  clinicalNotes: "Medical monitoring of cardiovascular, metabolic, and bone health is essential.",
+  relatedDisorders: [
+    "6B81",
+    "6B83"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6B81",
+  disorderName: "Bulimia nervosa",
+  category: "Feeding or eating disorders",
+  description: "Frequent, recurrent episodes of binge eating (e.g. once a week or more over a period of at least one month) accompanied by repeated inappropriate compensatory behaviours to prevent weight gain (e.g. self-induced vomiting, misuse of laxatives, fasting, excessive exercise).",
+  essentialFeatures: [
+    "Recurrent binge eating",
+    "Recurrent inappropriate compensatory behaviours",
+    "Undue influence of body weight/shape on self-evaluation"
+  ],
+  boundaryWithNormality: "Occasional overeating does not constitute binge eating; BN requires a sense of loss of control and compensatory behaviours.",
+  diagnosticRequirements: {
+    required: [
+      "Binge eating",
+      "Compensatory behaviours"
+    ],
+    supporting: [
+      "Preoccupation with body shape",
+      "Depressed mood",
+      "Guilt after eating"
+    ],
+    exclusions: [
+      "Meets criteria for Anorexia nervosa"
+    ],
+    minRequired: 2,
+    minSupporting: 1,
+    minDurationDays: 30,
+    durationLabel: "At least once a week for 1 month",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6B80",
+      name: "Anorexia nervosa",
+      distinction: "If significantly low weight is present, diagnose AN binge-eating/purging type"
+    },
+    {
+      code: "6B82",
+      name: "Binge eating disorder",
+      distinction: "BED lacks regular inappropriate compensatory behaviours"
+    }
+  ],
+  associatedFeatures: [
+    "Impulsivity",
+    "Substance use",
+    "Electrolyte imbalances",
+    "Dental enamel erosion"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Onset typically in late adolescence or early adulthood.",
+  culturalConsiderations: "Prevalence is higher in cultures where thinness is highly valued.",
+  genderRelatedFeatures: "More common in females.",
+  ageRelatedFeatures: "Usually presents in young adults.",
+  functionalImpact: "Social impairment due to secrecy around eating; potential severe medical complications.",
+  clinicalNotes: "Monitor electrolytes (especially potassium) if purging is frequent.",
+  relatedDisorders: [
+    "6B80",
+    "6B82"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6B82",
+  disorderName: "Binge eating disorder",
+  category: "Feeding or eating disorders",
+  description: "Frequent, recurrent episodes of binge eating (e.g. once a week or more over a period of at least one month) accompanied by negative emotions such as guilt or disgust, but not regularly followed by inappropriate compensatory behaviours.",
+  essentialFeatures: [
+    "Recurrent binge eating",
+    "Marked distress regarding binge eating",
+    "Absence of regular compensatory behaviours"
+  ],
+  boundaryWithNormality: "Distinguished from simple overeating by the sense of lack of control and marked distress.",
+  diagnosticRequirements: {
+    required: [
+      "Binge eating",
+      "Distress"
+    ],
+    supporting: [
+      "Eating much more rapidly than normal",
+      "Eating until uncomfortably full",
+      "Eating large amounts when not hungry",
+      "Eating alone due to embarrassment",
+      "Feeling disgusted with oneself"
+    ],
+    exclusions: [
+      "Bulimia nervosa"
+    ],
+    minRequired: 2,
+    minSupporting: 3,
+    minDurationDays: 30,
+    durationLabel: "At least once a week for 1 month",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6B81",
+      name: "Bulimia nervosa",
+      distinction: "BN involves regular compensatory behaviours"
+    }
+  ],
+  associatedFeatures: [
+    "Overweight or obesity",
+    "Depression",
+    "Anxiety"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Can occur in children but more commonly diagnosed in adults.",
+  culturalConsiderations: "Observed across diverse cultural groups.",
+  genderRelatedFeatures: "More balanced gender ratio compared to AN and BN, though still more common in females.",
+  ageRelatedFeatures: "Can present across the lifespan.",
+  functionalImpact: "Associated with impaired health-related quality of life and increased medical morbidity.",
+  clinicalNotes: "Address both the eating behaviour and associated emotional distress/comorbidities.",
+  relatedDisorders: [
+    "6B81"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6B83",
+  disorderName: "Avoidant-restrictive food intake disorder",
+  category: "Feeding or eating disorders",
+  description: "Avoidance or restriction of food intake that results in significant weight loss, failure to achieve expected weight gain, or significant nutritional deficiency, not motivated by weight or shape concerns.",
+  essentialFeatures: [
+    "Avoidance/restriction of food intake",
+    "Significant nutritional deficiency or weight loss",
+    "Absence of body image distortion"
+  ],
+  boundaryWithNormality: "Picky eating is common in childhood; ARFID is diagnosed only when it causes significant physical or psychosocial impairment.",
+  diagnosticRequirements: {
+    required: [
+      "Food avoidance/restriction",
+      "Nutritional deficiency or weight loss/failure to gain weight"
+    ],
+    supporting: [
+      "Lack of interest in eating",
+      "Sensory-based avoidance",
+      "Fear of aversive consequences of eating"
+    ],
+    exclusions: [
+      "Anorexia nervosa",
+      "Bulimia nervosa"
+    ],
+    minRequired: 2,
+    minSupporting: 1,
+    minDurationDays: 30,
+    durationLabel: "Persistent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6B80",
+      name: "Anorexia nervosa",
+      distinction: "AN involves fear of weight gain and body image distortion"
+    }
+  ],
+  associatedFeatures: [
+    "Anxiety disorders",
+    "Autism spectrum disorder",
+    "ADHD"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Most commonly presents in infancy or early childhood but can persist or arise in adulthood.",
+  culturalConsiderations: "Cultural food preferences should not be confused with ARFID.",
+  genderRelatedFeatures: "More equal gender distribution than AN/BN.",
+  ageRelatedFeatures: "Often begins in childhood.",
+  functionalImpact: "Can require enteral feeding; significantly impairs family/social meals.",
+  clinicalNotes: "Requires careful medical and nutritional assessment.",
+  relatedDisorders: [
+    "6B80"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6B84",
+  disorderName: "Pica",
+  category: "Feeding or eating disorders",
+  description: "Persistent eating of non-nutritive, non-food substances for a period of at least one month, inappropriate to the developmental level of the individual.",
+  essentialFeatures: [
+    "Eating non-nutritive, non-food substances",
+    "Behaviour is not culturally supported",
+    "Inappropriate to developmental level"
+  ],
+  boundaryWithNormality: "Mouthing of objects is normal in children under 2 years. Diagnosis usually not made under age 2.",
+  diagnosticRequirements: {
+    required: [
+      "Eating non-food substances"
+    ],
+    supporting: [
+      "Associated medical complications (e.g., intestinal obstruction)"
+    ],
+    exclusions: [
+      "Culturally sanctioned practices"
+    ],
+    minRequired: 1,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "At least 1 month",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Intellectual developmental disorders",
+    "Autism spectrum disorder",
+    "Iron deficiency anemia"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Most common in childhood.",
+  culturalConsiderations: "Some cultures sanction eating certain substances (e.g., clay); this is not pica.",
+  genderRelatedFeatures: "Can occur in pregnant women.",
+  ageRelatedFeatures: "Minimum mental age of 2 years required for diagnosis.",
+  functionalImpact: "Can lead to severe medical emergencies (poisoning, blockages).",
+  clinicalNotes: "Check for underlying nutritional deficiencies (e.g., zinc, iron).",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6B85",
+  disorderName: "Rumination-regurgitation disorder",
+  category: "Feeding or eating disorders",
+  description: "Intentional and repeated regurgitation of previously swallowed food, which may be re-chewed and re-swallowed, or deliberately spat out, occurring frequently (at least twice a week) for a period of at least one month.",
+  essentialFeatures: [
+    "Repeated regurgitation of food",
+    "Not due to a gastrointestinal condition",
+    "Not occurring exclusively during another eating disorder"
+  ],
+  boundaryWithNormality: "Distinguished from infant reflux which is involuntary and usually resolves.",
+  diagnosticRequirements: {
+    required: [
+      "Regurgitation of food"
+    ],
+    supporting: [
+      "Weight loss or failure to gain weight"
+    ],
+    exclusions: [
+      "Gastrointestinal medical conditions (e.g., GERD)",
+      "Anorexia nervosa"
+    ],
+    minRequired: 1,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "At least 1 month",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Intellectual developmental disorders"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Can present in infants, children, or adults.",
+  culturalConsiderations: "None specific.",
+  genderRelatedFeatures: "No established differences.",
+  ageRelatedFeatures: "In infants, can remit spontaneously.",
+  functionalImpact: "Can lead to malnutrition or dental problems.",
+  clinicalNotes: "Behavioural interventions (e.g., diaphragmatic breathing) are often effective.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6B8Y",
+  disorderName: "Other specified feeding or eating disorder",
+  category: "Feeding or eating disorders",
+  description: "Symptoms characteristic of a feeding or eating disorder that cause clinically significant distress or impairment, but do not meet the full criteria for any specific disorder.",
+  essentialFeatures: [
+    "Eating disorder symptoms causing significant impairment",
+    "Does not meet full criteria for a specific disorder"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Use when specific reasons for not meeting criteria are communicated.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6B8Z",
+  disorderName: "Feeding or eating disorder, unspecified",
+  category: "Feeding or eating disorders",
+  description: "Symptoms characteristic of a feeding or eating disorder that cause clinically significant distress or impairment, but do not meet the full criteria for any specific disorder, and the clinician chooses not to specify the reason.",
+  essentialFeatures: [
+    "Eating disorder symptoms causing significant impairment",
+    "Specific diagnostic criteria not met or insufficient information available"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Use primarily in emergency settings or when information is incomplete.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C00",
+  disorderName: "Bodily distress disorder",
+  category: "Disorders of bodily distress or bodily experience",
+  description: "Characterised by the presence of bodily symptoms that are distressing to the individual, and excessive attention directed toward the symptoms, which may be manifested by repeated contact with health care providers.",
+  essentialFeatures: [
+    "Distressing bodily symptoms",
+    "Excessive attention to symptoms",
+    "Significant impairment in functioning"
+  ],
+  boundaryWithNormality: "Distinguished from normal worry about illness by the persistent, excessive, and impairing nature of the preoccupation.",
+  diagnosticRequirements: {
+    required: [
+      "Distressing bodily symptoms",
+      "Excessive attention to symptoms"
+    ],
+    supporting: [
+      "Repeated medical consultations",
+      "Avoidance of activities"
+    ],
+    exclusions: [
+      "Delusional disorders"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "Several months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6B84",
+      name: "Hypochondriasis",
+      distinction: "In hypochondriasis, the focus is on having a disease rather than on the distressing somatic symptoms themselves."
+    }
+  ],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety",
+    "Frequent medical utilization"
+  ],
+  severitySpecifiers: [
+    {
+      level: "Mild",
+      description: "Impact is noticeable but functioning is maintained"
+    },
+    {
+      level: "Moderate",
+      description: "Significant interference with daily life"
+    },
+    {
+      level: "Severe",
+      description: "Pervasive impairment"
+    }
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "More commonly diagnosed in adults.",
+  culturalConsiderations: "Somatic presentation of distress is normative in many cultures; ensure the attention to symptoms is excessive within the cultural context.",
+  genderRelatedFeatures: "More common in females.",
+  ageRelatedFeatures: "Often begins in early adulthood.",
+  functionalImpact: "High healthcare utilization, occupational impairment, disability.",
+  clinicalNotes: "Avoid unnecessary medical investigations; focus on functional improvement.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C01",
+  disorderName: "Body integrity dysphoria",
+  category: "Disorders of bodily distress or bodily experience",
+  description: "Characterised by an intense and persistent desire to become physically disabled in a significant way (e.g., major amputation, paraplegia, blindness), with the feeling that the disabled body is their \"true\" body.",
+  essentialFeatures: [
+    "Intense desire for a specific physical disability",
+    "Feeling of mismatch between actual and desired body",
+    "Preoccupation causes significant distress or impairment"
+  ],
+  boundaryWithNormality: "Unambiguously pathological desire for healthy body parts to be disabled/amputated.",
+  diagnosticRequirements: {
+    required: [
+      "Desire for disability",
+      "Significant distress/impairment"
+    ],
+    supporting: [
+      "Pretending to be disabled",
+      "Attempts to self-injure to achieve disability"
+    ],
+    exclusions: [
+      "Psychotic disorders"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "Persistent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Secretive behaviour about the desire",
+    "Depression related to having a non-disabled body"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Desire often begins in early childhood or adolescence.",
+  culturalConsiderations: "Extremely rare condition, universally considered pathological.",
+  genderRelatedFeatures: "May be more common in males (based on limited data).",
+  ageRelatedFeatures: "Persistent throughout lifespan if not treated/addressed.",
+  functionalImpact: "High risk of severe self-inflicted injury.",
+  clinicalNotes: "Safety assessment is critical due to risk of self-amputation or purposeful injury.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C0Z",
+  disorderName: "Bodily distress disorder, unspecified",
+  category: "Disorders of bodily distress or bodily experience",
+  description: "Symptoms characteristic of a bodily distress disorder that cause clinically significant distress or impairment, but do not meet the full criteria, or information is insufficient.",
+  essentialFeatures: [
+    "Distressing bodily symptoms",
+    "Significant impairment"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Use when specific reasons for not meeting criteria are communicated.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C20",
+  disorderName: "Disorder due to substance use",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A range of disorders resulting from the use of psychoactive substances, including intoxication, harmful use, dependence, and withdrawal.",
+  essentialFeatures: [
+    "Substance use causing significant harm, dependence, or intoxication/withdrawal"
+  ],
+  boundaryWithNormality: "Occasional substance use is not a disorder unless it causes significant harm, distress, or meets criteria for dependence/intoxication.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C20.0",
+  disorderName: "Alcohol dependence",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A disorder of regulation of alcohol use arising from repeated or continuous use of alcohol. The characteristic feature is a strong internal drive to use alcohol, manifested by impaired ability to control use, increasing priority given to use over other activities, and persistence of use despite harm or negative consequences.",
+  essentialFeatures: [
+    "Impaired control over alcohol use",
+    "Increasing priority given to alcohol",
+    "Physiological features of dependence (tolerance, withdrawal)"
+  ],
+  boundaryWithNormality: "Distinguished from non-dependent hazardous drinking by the loss of control and physiological adaptations.",
+  diagnosticRequirements: {
+    required: [
+      "Impaired control",
+      "Priority given to alcohol use",
+      "Physiological dependence or continued use despite harm"
+    ],
+    supporting: [
+      "Tolerance",
+      "Withdrawal symptoms upon cessation",
+      "Craving"
+    ],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 365,
+    durationLabel: "Pattern over 12 months, or continuous over 1 month",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6C20.1",
+      name: "Harmful pattern of alcohol use",
+      distinction: "Does not meet criteria for dependence (lack of loss of control/physiological dependence)"
+    }
+  ],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety",
+    "Liver disease",
+    "Social and occupational impairment"
+  ],
+  severitySpecifiers: [
+    {
+      level: "Mild",
+      description: "Few symptoms beyond required"
+    },
+    {
+      level: "Moderate",
+      description: "Significant impairment"
+    },
+    {
+      level: "Severe",
+      description: "Pervasive impairment and medical complications"
+    }
+  ],
+  courseSpecifiers: [
+    "Currently using",
+    "In early remission",
+    "In sustained remission"
+  ],
+  developmentalPresentation: "Often develops over years; accelerated course possible in some.",
+  culturalConsiderations: "Prevalence varies widely based on cultural acceptance of alcohol.",
+  genderRelatedFeatures: "More common in males, but females may develop medical complications faster.",
+  ageRelatedFeatures: "Can present from adolescence through late life.",
+  functionalImpact: "Severe disruption of family, work, and health.",
+  clinicalNotes: "Screen for medical complications and withdrawal risk before detoxification.",
+  relatedDisorders: [
+    "6C20.1",
+    "6A70"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C20.1",
+  disorderName: "Harmful pattern of alcohol use",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A pattern of alcohol use that has caused clinically significant damage to a person’s physical or mental health, or has resulted in behaviour leading to harm to the health of others.",
+  essentialFeatures: [
+    "Pattern of alcohol use",
+    "Clinically significant physical or mental harm to self or others"
+  ],
+  boundaryWithNormality: "Requires actual harm, not just risk of harm.",
+  diagnosticRequirements: {
+    required: [
+      "Alcohol use",
+      "Evidence of harm"
+    ],
+    supporting: [
+      "Negative social consequences",
+      "Health decline"
+    ],
+    exclusions: [
+      "Alcohol dependence"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 365,
+    durationLabel: "Pattern over 12 months, or continuous over 1 month",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6C20.0",
+      name: "Alcohol dependence",
+      distinction: "Lacks loss of control and physiological dependence"
+    }
+  ],
+  associatedFeatures: [
+    "Injuries",
+    "Relationship problems"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [
+    "Episodic",
+    "Continuous"
+  ],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Varies by culture",
+  genderRelatedFeatures: "More common in males",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Significant physical or mental harm",
+  clinicalNotes: "Brief interventions are often effective.",
+  relatedDisorders: [
+    "6C20.0"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C20.2",
+  disorderName: "Alcohol intoxication",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A clinically significant transient condition developing during or shortly after the consumption of alcohol, characterised by disturbances in level of consciousness, cognition, perception, affect, or behaviour.",
+  essentialFeatures: [
+    "Recent consumption of alcohol",
+    "Clinically significant maladaptive behavioural or psychological changes"
+  ],
+  boundaryWithNormality: "Must cause clinically significant disturbance beyond mild social effects.",
+  diagnosticRequirements: {
+    required: [
+      "Recent alcohol consumption",
+      "Behavioural/psychological changes"
+    ],
+    supporting: [
+      "Slurred speech",
+      "Incoordination",
+      "Unsteady gait",
+      "Nystagmus",
+      "Impairment in attention or memory",
+      "Stupor or coma"
+    ],
+    exclusions: [
+      "Due to another medical condition"
+    ],
+    minRequired: 2,
+    minSupporting: 1,
+    minDurationDays: 1,
+    durationLabel: "Transient",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [
+    {
+      level: "Uncomplicated",
+      description: ""
+    },
+    {
+      level: "With delirium",
+      description: ""
+    }
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Risk of injury or accidents",
+  clinicalNotes: "Monitor airway and breathing in severe cases.",
+  relatedDisorders: [
+    "6C20.0"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C20.3",
+  disorderName: "Alcohol withdrawal",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A cluster of symptoms, behaviours and/or physiological features that occur upon cessation or reduction of use of alcohol in individuals who have developed dependence or have used alcohol heavily for a prolonged period.",
+  essentialFeatures: [
+    "Cessation or reduction of heavy, prolonged alcohol use",
+    "Specific withdrawal symptoms"
+  ],
+  boundaryWithNormality: "Simple hangover does not meet criteria; requires a clinical withdrawal syndrome.",
+  diagnosticRequirements: {
+    required: [
+      "Cessation/reduction of alcohol"
+    ],
+    supporting: [
+      "Autonomic hyperactivity (e.g., sweating, tachycardia)",
+      "Increased hand tremor",
+      "Insomnia",
+      "Nausea or vomiting",
+      "Transient visual, tactile, or auditory hallucinations or illusions",
+      "Psychomotor agitation",
+      "Anxiety",
+      "Generalized tonic-clonic seizures"
+    ],
+    exclusions: [
+      "Symptoms not due to another condition"
+    ],
+    minRequired: 1,
+    minSupporting: 2,
+    minDurationDays: 1,
+    durationLabel: "Acute",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [
+    {
+      level: "Uncomplicated",
+      description: ""
+    },
+    {
+      level: "With perceptual disturbances",
+      description: ""
+    },
+    {
+      level: "With seizures",
+      description: ""
+    },
+    {
+      level: "With delirium",
+      description: ""
+    }
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Can be life-threatening",
+  clinicalNotes: "Medical management often required (e.g., benzodiazepines).",
+  relatedDisorders: [
+    "6C20.0"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C21",
+  disorderName: "Cannabis-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A range of disorders resulting from the use of cannabis, including dependence, harmful use, intoxication, and withdrawal.",
+  essentialFeatures: [
+    "Cannabis use causing significant impairment, distress, or withdrawal/intoxication"
+  ],
+  boundaryWithNormality: "Occasional use without harm or dependence is not a disorder.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category for cannabis disorders.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C22",
+  disorderName: "Synthetic cannabinoid-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A range of disorders resulting from the use of synthetic cannabinoids, including dependence, harmful use, intoxication, and withdrawal.",
+  essentialFeatures: [
+    "Synthetic cannabinoid use causing significant impairment or distress"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Can have more severe psychiatric and physical side effects than natural cannabis.",
+  clinicalNotes: "Toxicity can be severe and unpredictable.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C23",
+  disorderName: "Opioid-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A range of disorders resulting from the use of opioids, including dependence, harmful use, intoxication, and withdrawal.",
+  essentialFeatures: [
+    "Opioid use causing significant impairment, distress, dependence, or intoxication/withdrawal"
+  ],
+  boundaryWithNormality: "Use of prescribed opioids exactly as directed without loss of control or harm is not a disorder, even if physiological tolerance/withdrawal develops.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "High risk of fatal overdose.",
+  clinicalNotes: "Parent category for opioid disorders.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C24",
+  disorderName: "Sedative or hypnotic-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "A range of disorders resulting from the use of sedatives, hypnotics, or anxiolytics (e.g., benzodiazepines), including dependence, harmful use, intoxication, and withdrawal.",
+  essentialFeatures: [
+    "Sedative/hypnotic use causing significant impairment, distress, dependence, or intoxication/withdrawal"
+  ],
+  boundaryWithNormality: "Use of prescribed medications exactly as directed without loss of control or harm is not a disorder.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category for sedative/hypnotic disorders. Withdrawal can be life-threatening.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C25",
+  disorderName: "Cocaine-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of cocaine, including dependence, harmful use, intoxication, and withdrawal.",
+  essentialFeatures: [
+    "Cocaine use causing significant impairment, distress, dependence, or intoxication/withdrawal"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category for cocaine disorders.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C26",
+  disorderName: "Stimulant-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of stimulants (e.g., amphetamine, methamphetamine), including dependence, harmful use, intoxication, and withdrawal.",
+  essentialFeatures: [
+    "Stimulant use causing significant impairment, distress, dependence, or intoxication/withdrawal"
+  ],
+  boundaryWithNormality: "Use of prescribed stimulants for ADHD exactly as directed is not a disorder.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C27",
+  disorderName: "Caffeine-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of caffeine, primarily intoxication and withdrawal. Note: Caffeine dependence is not recognized as a disorder in ICD-11.",
+  essentialFeatures: [
+    "Caffeine use causing clinically significant intoxication or withdrawal syndromes"
+  ],
+  boundaryWithNormality: "Regular caffeine use without significant distress or withdrawal impairment is normative.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C28",
+  disorderName: "Hallucinogen-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of hallucinogens (e.g., LSD, psilocybin).",
+  essentialFeatures: [
+    "Hallucinogen use causing significant impairment, distress, or intoxication"
+  ],
+  boundaryWithNormality: "Culturally sanctioned use in specific contexts may not qualify if no impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C29",
+  disorderName: "Nicotine-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of nicotine, primarily dependence and withdrawal.",
+  essentialFeatures: [
+    "Nicotine use causing dependence or withdrawal"
+  ],
+  boundaryWithNormality: "Infrequent use without dependence or withdrawal may not meet criteria.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C2A",
+  disorderName: "Volatile inhalant-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of volatile inhalants (e.g., glue, solvents).",
+  essentialFeatures: [
+    "Inhalant use causing significant impairment, distress, dependence, or intoxication"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "High risk of brain damage or sudden death.",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C2B",
+  disorderName: "MDMA-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of MDMA (ecstasy) or related drugs.",
+  essentialFeatures: [
+    "MDMA use causing significant impairment, distress, or intoxication"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C2C",
+  disorderName: "Dissociative drug-related disorder",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of dissociative drugs (e.g., PCP, ketamine).",
+  essentialFeatures: [
+    "Dissociative drug use causing significant impairment, distress, or intoxication"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C2D",
+  disorderName: "Multiple specified substances",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of multiple specified psychoactive substances, where no single substance dominates the clinical presentation.",
+  essentialFeatures: [
+    "Use of multiple substances causing significant impairment"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C2E",
+  disorderName: "Other specified psychoactive substance",
+  category: "Disorders due to substance use or addictive behaviours",
+  description: "Disorders resulting from the use of other specified psychoactive substances not classified elsewhere.",
+  essentialFeatures: [
+    "Use of a specified substance causing significant impairment"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C40",
+  disorderName: "Gambling disorder",
+  category: "Disorders due to addictive behaviours",
+  description: "A pattern of persistent or recurrent gambling behaviour, which may be online or offline, manifested by impaired control over gambling, increasing priority given to gambling over other life interests, and continuation of gambling despite negative consequences.",
+  essentialFeatures: [
+    "Impaired control over gambling",
+    "Increasing priority given to gambling",
+    "Continuation despite negative consequences"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment in personal, family, social, educational, occupational or other important areas of functioning.",
+  diagnosticRequirements: {
+    required: [
+      "Impaired control",
+      "Increasing priority",
+      "Continuation despite harm"
+    ],
+    supporting: [
+      "Chasing losses",
+      "Lying about gambling",
+      "Relying on others for money to relieve gambling debt"
+    ],
+    exclusions: [
+      "Bipolar disorder (manic episode)"
+    ],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 365,
+    durationLabel: "Pattern normally evident over at least 12 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety",
+    "Substance use"
+  ],
+  severitySpecifiers: [
+    "Predominantly online",
+    "Predominantly offline"
+  ],
+  courseSpecifiers: [
+    "Episodic",
+    "Continuous"
+  ],
+  developmentalPresentation: "Usually begins in adolescence or early adulthood.",
+  culturalConsiderations: "Cultural acceptance of gambling varies.",
+  genderRelatedFeatures: "Historically more common in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Severe financial, relationship, and legal consequences.",
+  clinicalNotes: "Assess suicide risk.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C50",
+  disorderName: "Gaming disorder",
+  category: "Disorders due to addictive behaviours",
+  description: "A pattern of persistent or recurrent gaming behaviour, which may be online or offline, manifested by impaired control over gaming, increasing priority given to gaming over other activities, and continuation of gaming despite negative consequences.",
+  essentialFeatures: [
+    "Impaired control over gaming",
+    "Increasing priority given to gaming",
+    "Continuation despite negative consequences"
+  ],
+  boundaryWithNormality: "Intense gaming is not a disorder unless it causes significant functional impairment and meets criteria for loss of control.",
+  diagnosticRequirements: {
+    required: [
+      "Impaired control",
+      "Increasing priority",
+      "Continuation despite harm"
+    ],
+    supporting: [
+      "Withdrawal-like symptoms (irritability when not gaming)",
+      "Tolerance (need for longer sessions)"
+    ],
+    exclusions: [],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 365,
+    durationLabel: "Pattern normally evident over at least 12 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Sleep deprivation",
+    "Dietary neglect",
+    "Depression"
+  ],
+  severitySpecifiers: [
+    "Predominantly online",
+    "Predominantly offline"
+  ],
+  courseSpecifiers: [
+    "Episodic",
+    "Continuous"
+  ],
+  developmentalPresentation: "Commonly arises in adolescence.",
+  culturalConsiderations: "Highly prevalent globally.",
+  genderRelatedFeatures: "More common in males.",
+  ageRelatedFeatures: "Younger individuals may have shorter duration requirement if symptoms are severe.",
+  functionalImpact: "Educational failure, social isolation.",
+  clinicalNotes: "Family involvement is often required for treatment in adolescents.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C51",
+  disorderName: "Hazardous gaming",
+  category: "Disorders due to addictive behaviours",
+  description: "A pattern of gaming that appreciably increases the risk of harmful physical or mental health consequences to the individual or to others around them, but does not yet meet full criteria for gaming disorder.",
+  essentialFeatures: [
+    "Pattern of gaming that risks significant harm",
+    "Does not meet full criteria for gaming disorder"
+  ],
+  boundaryWithNormality: "Distinguished from normal gaming by the presence of significant risk or emerging negative consequences.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Considered a risk factor or precursor.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C5Y",
+  disorderName: "Other specified disorder due to addictive behaviours",
+  category: "Disorders due to addictive behaviours",
+  description: "A disorder characterised by a pattern of addictive behaviour other than gambling or gaming, causing clinically significant impairment.",
+  essentialFeatures: [
+    "Addictive behaviour causing impairment",
+    "Not gambling or gaming"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Specify the behaviour (e.g., compulsive buying, internet use).",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C5Z",
+  disorderName: "Disorder due to addictive behaviours, unspecified",
+  category: "Disorders due to addictive behaviours",
+  description: "Symptoms of an addictive behaviour disorder that cause impairment but do not meet full criteria or lack sufficient information.",
+  essentialFeatures: [
+    "Addictive behaviour causing impairment"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C70",
+  disorderName: "Impulse control disorder",
+  category: "Impulse control disorders",
+  description: "A group of disorders characterised by the repeated failure to resist an impulse, drive, or urge to perform an act that is rewarding to the person, despite longer-term harm.",
+  essentialFeatures: [
+    "Failure to resist impulses",
+    "Action provides short-term reward/relief",
+    "Long-term harm"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment or harm.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C70.0",
+  disorderName: "Pyromania",
+  category: "Impulse control disorders",
+  description: "Characterised by multiple acts of, or attempts at, setting fire to property or other objects, without apparent motive (e.g., financial gain, revenge), along with an intense preoccupation with fire and its context.",
+  essentialFeatures: [
+    "Multiple acts of fire-setting without motive",
+    "Preoccupation with fire",
+    "Tension/arousal before the act and relief/pleasure afterwards"
+  ],
+  boundaryWithNormality: "Distinguished from arson by the lack of external motivation (money, revenge, politics).",
+  diagnosticRequirements: {
+    required: [
+      "Multiple acts of fire-setting",
+      "Lack of apparent motive",
+      "Preoccupation with fire",
+      "Tension before, relief after"
+    ],
+    supporting: [
+      "Watching fires in local neighbourhood",
+      "Fascination with fire service equipment"
+    ],
+    exclusions: [
+      "Conduct disorder",
+      "Manic episode",
+      "Substance intoxication"
+    ],
+    minRequired: 4,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Multiple episodes",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Alcohol use",
+    "Other impulse control disorders"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "May begin in childhood.",
+  culturalConsiderations: "None specific.",
+  genderRelatedFeatures: "More common in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Severe legal and safety consequences.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C70.1",
+  disorderName: "Kleptomania",
+  category: "Impulse control disorders",
+  description: "Characterised by the recurrent failure to resist impulses to steal objects that are not needed for personal use or for their monetary value.",
+  essentialFeatures: [
+    "Recurrent failure to resist stealing objects not needed for use/value",
+    "Increasing sense of tension before stealing",
+    "Pleasure, gratification, or relief at the time of committing the theft"
+  ],
+  boundaryWithNormality: "Distinguished from ordinary theft by the lack of utility or monetary value of the stolen items and the impulse-driven nature of the act.",
+  diagnosticRequirements: {
+    required: [
+      "Recurrent failure to resist stealing",
+      "Objects not needed",
+      "Tension before, relief during/after"
+    ],
+    supporting: [
+      "Hoarding or throwing away stolen items",
+      "Guilt or depression following the act"
+    ],
+    exclusions: [
+      "Stealing due to anger/vengeance",
+      "Conduct disorder",
+      "Antisocial personality disorder",
+      "Manic episode"
+    ],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Recurrent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety",
+    "Eating disorders"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Often begins in adolescence.",
+  culturalConsiderations: "None specific.",
+  genderRelatedFeatures: "More common in females.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Legal problems, distress, impaired relationships.",
+  clinicalNotes: "Individuals often experience significant guilt.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C70.2",
+  disorderName: "Compulsive sexual behaviour disorder",
+  category: "Impulse control disorders",
+  description: "Characterised by a persistent pattern of failure to control intense, repetitive sexual impulses or urges resulting in repetitive sexual behaviour.",
+  essentialFeatures: [
+    "Failure to control intense sexual impulses",
+    "Sexual behaviour becomes a central focus of life to the neglect of health/care/interests",
+    "Unsuccessful efforts to reduce the behaviour",
+    "Continued behaviour despite adverse consequences"
+  ],
+  boundaryWithNormality: "Must cause marked distress or significant impairment. High sexual desire alone is not a disorder.",
+  diagnosticRequirements: {
+    required: [
+      "Failure to control sexual impulses",
+      "Neglect of other areas of life",
+      "Unsuccessful efforts to stop",
+      "Continuation despite harm"
+    ],
+    supporting: [
+      "Using sexual behaviour to cope with negative mood"
+    ],
+    exclusions: [
+      "Paraphilic disorders",
+      "Manic episodes"
+    ],
+    minRequired: 4,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety",
+    "Substance use"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Often begins in late adolescence or early adulthood.",
+  culturalConsiderations: "Must not be diagnosed solely based on moral distress over sexual behaviour.",
+  genderRelatedFeatures: "More commonly diagnosed in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Severe relationship, occupational, and financial consequences.",
+  clinicalNotes: "Distress related solely to moral judgments about one's sexual orientation or preferences is not grounds for this diagnosis.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C71",
+  disorderName: "Intermittent explosive disorder",
+  category: "Impulse control disorders",
+  description: "Characterised by repeated, brief episodes of verbal or physical aggression or destruction of property that represent a failure to control aggressive impulses, with the intensity of the outburst or degree of aggressiveness being grossly out of proportion to the provocation or precipitating psychosocial stressors.",
+  essentialFeatures: [
+    "Recurrent behavioural outbursts representing a failure to control aggressive impulses",
+    "Outbursts are grossly out of proportion to provocation",
+    "Outbursts are not premeditated and are not committed to achieve a tangible objective"
+  ],
+  boundaryWithNormality: "Normal anger is proportionate and goal-directed. IED involves disproportionate, impulsive rage.",
+  diagnosticRequirements: {
+    required: [
+      "Recurrent aggressive outbursts",
+      "Disproportionate to provocation",
+      "Not premeditated"
+    ],
+    supporting: [
+      "Rapid onset of outbursts",
+      "Post-outburst distress/remorse"
+    ],
+    exclusions: [
+      "Antisocial personality disorder",
+      "Borderline personality disorder",
+      "Substance intoxication",
+      "Conduct disorder"
+    ],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Recurrent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety",
+    "Substance use"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Typically begins in late childhood or adolescence.",
+  culturalConsiderations: "Assess provocation in cultural context.",
+  genderRelatedFeatures: "More common in males.",
+  ageRelatedFeatures: "Less common in older adults.",
+  functionalImpact: "Job loss, school suspension, divorce, legal issues.",
+  clinicalNotes: "Must cause marked distress or impairment in occupational/interpersonal functioning.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C7Y",
+  disorderName: "Other specified impulse control disorder",
+  category: "Impulse control disorders",
+  description: "Symptoms of an impulse control disorder that cause clinically significant distress or impairment, but do not meet the full criteria for a specific disorder.",
+  essentialFeatures: [
+    "Impulse control symptoms causing impairment"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C7Z",
+  disorderName: "Impulse control disorder, unspecified",
+  category: "Impulse control disorders",
+  description: "Symptoms of an impulse control disorder that cause clinically significant distress or impairment, but do not meet the full criteria for a specific disorder, reason unspecified.",
+  essentialFeatures: [
+    "Impulse control symptoms causing impairment"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C90",
+  disorderName: "Oppositional defiant disorder",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "A persistent pattern of markedly defiant, disobedient, provocative or spiteful behaviour that occurs more frequently than is typically observed in individuals of comparable age and developmental level.",
+  essentialFeatures: [
+    "Persistent defiant or disobedient behaviour",
+    "More frequent/severe than typical for age"
+  ],
+  boundaryWithNormality: "Must cause clinically significant impairment or distress and be outside the normal range of oppositional behaviour for the child's developmental stage.",
+  diagnosticRequirements: {
+    required: [
+      "Defiant/provocative behaviour"
+    ],
+    supporting: [
+      "Losing temper",
+      "Arguing with adults",
+      "Deliberately annoying others",
+      "Blaming others for mistakes",
+      "Being touchy or easily annoyed",
+      "Being angry or resentful"
+    ],
+    exclusions: [
+      "Behaviour occurs exclusively during a mood or psychotic disorder"
+    ],
+    minRequired: 4,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6C91",
+      name: "Conduct-dissocial disorder",
+      distinction: "CD involves more severe violations of others rights or societal norms"
+    }
+  ],
+  associatedFeatures: [
+    "ADHD",
+    "Learning disorders",
+    "Substance use"
+  ],
+  severitySpecifiers: [
+    {
+      level: "Mild",
+      description: "Symptoms confined to one setting"
+    },
+    {
+      level: "Moderate",
+      description: "Symptoms in two settings"
+    },
+    {
+      level: "Severe",
+      description: "Symptoms in three or more settings"
+    }
+  ],
+  courseSpecifiers: [
+    "With chronic irritability-anger"
+  ],
+  developmentalPresentation: "Symptoms usually appear during preschool years.",
+  culturalConsiderations: "Assess what is considered normative opposition in the child's culture.",
+  genderRelatedFeatures: "More common in males before puberty.",
+  ageRelatedFeatures: "Rarely diagnosed after early adolescence.",
+  functionalImpact: "Significant impairment in family and school functioning.",
+  clinicalNotes: "Parent management training is a first-line treatment.",
+  relatedDisorders: [
+    "6C91",
+    "6A60"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C91",
+  disorderName: "Conduct-dissocial disorder",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "A repetitive and persistent pattern of behaviour in which the basic rights of others or major age-appropriate societal norms or rules are violated.",
+  essentialFeatures: [
+    "Persistent violation of others rights or societal norms",
+    "Significant impairment in functioning"
+  ],
+  boundaryWithNormality: "Isolated acts of antisocial behaviour do not qualify; must be a persistent pattern.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C91.0",
+  disorderName: "Childhood-onset conduct disorder",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "A pattern of conduct disorder where at least one symptom characteristic of conduct disorder was present prior to age 10 years.",
+  essentialFeatures: [
+    "Violation of rights/norms",
+    "Onset before age 10"
+  ],
+  boundaryWithNormality: "Requires a persistent pattern, not isolated acts.",
+  diagnosticRequirements: {
+    required: [
+      "Onset before age 10",
+      "Violation of rights/norms"
+    ],
+    supporting: [
+      "Aggression to people and animals",
+      "Destruction of property",
+      "Deceitfulness or theft",
+      "Serious violations of rules"
+    ],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 1,
+    minDurationDays: 365,
+    durationLabel: "Pattern over 12 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "ADHD",
+    "Lower verbal IQ",
+    "Peer rejection"
+  ],
+  severitySpecifiers: [
+    "Mild",
+    "Moderate",
+    "Severe"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Typically more aggressive and more likely to persist into adulthood than adolescent-onset.",
+  culturalConsiderations: "Consider environmental context (e.g., high-crime areas).",
+  genderRelatedFeatures: "Much more common in males.",
+  ageRelatedFeatures: "Diagnosed prior to age 10.",
+  functionalImpact: "High risk for adult antisocial personality disorder and criminal behaviour.",
+  clinicalNotes: "Early intervention is critical.",
+  relatedDisorders: [
+    "6C90"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C91.1",
+  disorderName: "Adolescent-onset conduct disorder",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "A pattern of conduct disorder where no symptoms characteristic of conduct disorder were present prior to age 10 years.",
+  essentialFeatures: [
+    "Violation of rights/norms",
+    "Onset at or after age 10"
+  ],
+  boundaryWithNormality: "Requires a persistent pattern, not isolated acts.",
+  diagnosticRequirements: {
+    required: [
+      "Onset after age 10",
+      "Violation of rights/norms"
+    ],
+    supporting: [
+      "Aggression",
+      "Destruction of property",
+      "Deceitfulness",
+      "Rule violations"
+    ],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 1,
+    minDurationDays: 365,
+    durationLabel: "Pattern over 12 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Peer influence",
+    "Substance use"
+  ],
+  severitySpecifiers: [
+    "Mild",
+    "Moderate",
+    "Severe"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Individuals are less likely to display aggressive behaviours and have more normative peer relationships compared to childhood-onset.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More balanced male-to-female ratio than childhood-onset.",
+  ageRelatedFeatures: "Diagnosed after age 10.",
+  functionalImpact: "Often remits by adulthood, though some risk remains.",
+  clinicalNotes: "Peer group interventions can be effective or sometimes iatrogenic if grouping antisocial youth together.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C91.2",
+  disorderName: "Conduct disorder, unspecified onset",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "A pattern of conduct disorder where the criteria for the disorder are met, but there is not enough information available to determine whether the onset was before or after age 10 years.",
+  essentialFeatures: [
+    "Violation of rights/norms",
+    "Onset age unknown"
+  ],
+  boundaryWithNormality: "Requires a persistent pattern, not isolated acts.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C92",
+  disorderName: "Conduct-dissocial disorder with limited prosocial emotions",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "Conduct-dissocial disorder characterised by a persistent lack of empathy, guilt, or remorse; superficial or deficient affect; and a lack of concern about performance in important activities.",
+  essentialFeatures: [
+    "Meets criteria for conduct disorder",
+    "Persistent lack of prosocial emotions (callous-unemotional traits)"
+  ],
+  boundaryWithNormality: "Callous traits must be persistent over multiple settings and relationships.",
+  diagnosticRequirements: {
+    required: [
+      "Meets criteria for conduct disorder",
+      "Limited prosocial emotions"
+    ],
+    supporting: [
+      "Lack of remorse or guilt",
+      "Callous-lack of empathy",
+      "Unconcerned about performance",
+      "Shallow or deficient affect"
+    ],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 2,
+    minDurationDays: 365,
+    durationLabel: "Pattern over 12 months",
+    minSeverity: 3,
+    severityLabel: "Severe"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "High risk for psychopathy in adulthood",
+    "Severe aggression"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Trait-like presentation visible early.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More common in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Severe disruption of social functioning; poor response to typical parenting/behavioural interventions.",
+  clinicalNotes: "Requires specialised interventions focusing on reward rather than punishment.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C9Y",
+  disorderName: "Other specified disruptive behaviour disorder",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "Symptoms of a disruptive behaviour disorder that cause clinically significant distress or impairment, but do not meet the full criteria for a specific disorder.",
+  essentialFeatures: [
+    "Disruptive behaviour causing impairment"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6C9Z",
+  disorderName: "Disruptive behaviour disorder, unspecified",
+  category: "Disruptive behaviour or dissocial disorders",
+  description: "Symptoms of a disruptive behaviour disorder that cause clinically significant distress or impairment, but do not meet the full criteria for a specific disorder, reason unspecified.",
+  essentialFeatures: [
+    "Disruptive behaviour causing impairment"
+  ],
+  boundaryWithNormality: "Requires clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D10",
+  disorderName: "Personality disorder",
+  category: "Personality disorders and related traits",
+  description: "Characterised by problems in functioning of aspects of the self and/or interpersonal dysfunction that have persisted over an extended period of time (e.g., 2 years or more). The disturbance is manifest in patterns of cognition, emotional experience, emotional expression, and behaviour that are maladaptive.",
+  essentialFeatures: [
+    "Long-standing problems in self-functioning (e.g., identity, self-worth, self-direction)",
+    "Long-standing problems in interpersonal functioning (e.g., ability to develop and maintain close relationships, conflict)",
+    "Patterns are maladaptive and relatively inflexible"
+  ],
+  boundaryWithNormality: "Distinguished from normal personality variations by the presence of significant impairment in personal, family, social, educational, occupational or other important areas of functioning.",
+  diagnosticRequirements: {
+    required: [
+      "Self dysfunction",
+      "Interpersonal dysfunction",
+      "Persistent pattern (≥2 years)",
+      "Significant impairment"
+    ],
+    supporting: [
+      "Rigid/inflexible responses to stress",
+      "Emotional dysregulation"
+    ],
+    exclusions: [
+      "Disturbance exclusively due to severe mental or neurocognitive disorder"
+    ],
+    minRequired: 4,
+    minSupporting: 0,
+    minDurationDays: 730,
+    durationLabel: "≥2 years",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety",
+    "Substance use",
+    "Self-harm"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Typically apparent by late adolescence or early adulthood, but can be diagnosed in adolescence if unusually severe.",
+  culturalConsiderations: "Traits must be evaluated relative to cultural norms.",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Traits often become less severe or change presentation in late adulthood.",
+  functionalImpact: "Variable depending on severity.",
+  clinicalNotes: "ICD-11 dimensional approach replaces previous categorical types (e.g., Avoidant, Dependent).",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D10.0",
+  disorderName: "Mild personality disorder",
+  category: "Personality disorders and related traits",
+  description: "Personality disorder of mild severity, causing some distress or impairment in social, occupational, or other important areas of functioning, but the individual is generally able to maintain most roles and relationships.",
+  essentialFeatures: [
+    "Meets criteria for Personality Disorder",
+    "Mild severity of dysfunction"
+  ],
+  boundaryWithNormality: "Impairment is noticeable but not pervasive.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Mild to moderate.",
+  clinicalNotes: "",
+  relatedDisorders: [
+    "6D10"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D10.1",
+  disorderName: "Moderate personality disorder",
+  category: "Personality disorders and related traits",
+  description: "Personality disorder of moderate severity, with marked problems in self and interpersonal functioning that are pervasive across multiple contexts and lead to significant impairment in multiple life areas.",
+  essentialFeatures: [
+    "Meets criteria for Personality Disorder",
+    "Moderate severity of dysfunction"
+  ],
+  boundaryWithNormality: "Impairment is pervasive and significant.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Significant.",
+  clinicalNotes: "",
+  relatedDisorders: [
+    "6D10"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D10.2",
+  disorderName: "Severe personality disorder",
+  category: "Personality disorders and related traits",
+  description: "Personality disorder of severe severity, with severe problems in self and interpersonal functioning that are highly pervasive, inflexible, and lead to severe impairment across almost all life areas.",
+  essentialFeatures: [
+    "Meets criteria for Personality Disorder",
+    "Severe severity of dysfunction",
+    "Risk of harm to self or others may be present"
+  ],
+  boundaryWithNormality: "Extreme impairment, often requiring extensive support.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Pervasive and severe.",
+  clinicalNotes: "",
+  relatedDisorders: [
+    "6D10"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D11",
+  disorderName: "Prominent personality traits or patterns",
+  category: "Personality disorders and related traits",
+  description: "Trait domain qualifiers that can be used to describe the specific clinical features of a personality disorder.",
+  essentialFeatures: [
+    "Trait domain specifiers for Personality Disorder"
+  ],
+  boundaryWithNormality: "Used as specifiers.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category for traits.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D11.0",
+  disorderName: "Negative affectivity",
+  category: "Personality disorders and related traits",
+  description: "A tendency to experience a broad range of negative emotions with a frequency and intensity out of proportion to the situation (e.g., anxiety, anger, vulnerability, depression).",
+  essentialFeatures: [
+    "Frequent and intense negative emotions",
+    "Emotional lability",
+    "Poor emotion regulation"
+  ],
+  boundaryWithNormality: "Significantly more intense/frequent than normative.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Trait specifier.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D11.1",
+  disorderName: "Detachment",
+  category: "Personality disorders and related traits",
+  description: "A tendency to maintain interpersonal distance (social detachment) and emotional distance (emotional detachment).",
+  essentialFeatures: [
+    "Social detachment (avoidance of social interactions, lack of friendships)",
+    "Emotional detachment (limited emotional expression, restricted affect)"
+  ],
+  boundaryWithNormality: "Distinct from introversion by the marked impairment in interpersonal functioning.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Trait specifier.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D11.2",
+  disorderName: "Dissociality",
+  category: "Personality disorders and related traits",
+  description: "A disregard for the rights and feelings of others, encompassing both self-centeredness and lack of empathy.",
+  essentialFeatures: [
+    "Callousness, lack of empathy",
+    "Ruthlessness, manipulation, or exploitation",
+    "Hostility or aggression"
+  ],
+  boundaryWithNormality: "Markedly beyond normative self-interest.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Trait specifier.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D11.3",
+  disorderName: "Disinhibition",
+  category: "Personality disorders and related traits",
+  description: "A tendency to act rashly based on immediate internal or external stimuli, without consideration of potential negative consequences.",
+  essentialFeatures: [
+    "Impulsivity",
+    "Distractibility",
+    "Irresponsibility",
+    "Recklessness"
+  ],
+  boundaryWithNormality: "Markedly beyond normative impulsivity.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Trait specifier.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D11.4",
+  disorderName: "Anankastia",
+  category: "Personality disorders and related traits",
+  description: "A narrow focus on one’s rigid standard of perfection and of right and wrong, and on controlling one’s own and others’ behaviour to ensure conformity to these standards.",
+  essentialFeatures: [
+    "Perfectionism",
+    "Rigidity",
+    "Stubbornness",
+    "Controlling behaviour",
+    "Preoccupation with rules/details"
+  ],
+  boundaryWithNormality: "Markedly beyond normative conscientiousness.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Trait specifier.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D11.5",
+  disorderName: "Borderline pattern",
+  category: "Personality disorders and related traits",
+  description: "A pattern of instability of interpersonal relationships, self-image, and affects, and marked impulsivity.",
+  essentialFeatures: [
+    "Frantic efforts to avoid abandonment",
+    "Unstable relationships",
+    "Identity disturbance",
+    "Impulsivity in self-damaging areas",
+    "Recurrent suicidal behaviour/self-mutilation",
+    "Affective instability",
+    "Chronic feelings of emptiness",
+    "Inappropriate anger",
+    "Transient paranoia or dissociation"
+  ],
+  boundaryWithNormality: "Pervasive pattern causing severe distress or impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Pattern specifier (retained from DSM-5/ICD-10 to ease transition).",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D30",
+  disorderName: "Factitious disorder imposed on self",
+  category: "Factitious disorders",
+  description: "Falsification of physical or psychological signs or symptoms, or induction of injury or disease, associated with identified deception. The individual presents themselves to others as ill, impaired, or injured. The deceptive behaviour is evident even in the absence of obvious external rewards.",
+  essentialFeatures: [
+    "Falsification of symptoms or induction of injury/disease in oneself",
+    "Presentation as ill or impaired",
+    "Absence of obvious external reward (e.g., financial gain)"
+  ],
+  boundaryWithNormality: "Distinct from malingering where there is a clear external incentive.",
+  diagnosticRequirements: {
+    required: [
+      "Falsification/induction of symptoms in self",
+      "Deceptive behaviour",
+      "No obvious external reward"
+    ],
+    supporting: [
+      "Extensive medical history across multiple hospitals",
+      "Symptoms only occur when observed",
+      "Eagerness to undergo procedures"
+    ],
+    exclusions: [
+      "Malingering",
+      "Delusional disorder"
+    ],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [
+    {
+      code: "6C20",
+      name: "Bodily distress disorder",
+      distinction: "In BDD, symptoms are not intentionally produced or feigned."
+    }
+  ],
+  associatedFeatures: [
+    "Personality disorder traits (especially borderline)",
+    "Depression",
+    "Healthcare profession background"
+  ],
+  severitySpecifiers: [
+    "Single episode",
+    "Recurrent episodes"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Usually begins in early adulthood.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More common in females.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "High risk of iatrogenic complications and severe morbidity.",
+  clinicalNotes: "Can be life-threatening. Confrontation should be handled carefully.",
+  relatedDisorders: [
+    "6D31"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D31",
+  disorderName: "Factitious disorder imposed on another",
+  category: "Factitious disorders",
+  description: "Falsification of physical or psychological signs or symptoms, or induction of injury or disease, in another person (the victim). The perpetrator presents the victim to others as ill, impaired, or injured.",
+  essentialFeatures: [
+    "Falsification of symptoms or induction of injury/disease in another person",
+    "Presentation of the victim as ill",
+    "Absence of obvious external reward for the perpetrator"
+  ],
+  boundaryWithNormality: "Considered a form of abuse; clearly pathological.",
+  diagnosticRequirements: {
+    required: [
+      "Falsification/induction of symptoms in another",
+      "Deceptive behaviour by perpetrator",
+      "No obvious external reward"
+    ],
+    supporting: [
+      "Victims symptoms improve when separated from perpetrator"
+    ],
+    exclusions: [
+      "Malingering by proxy (e.g., for financial gain)"
+    ],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 3,
+    severityLabel: "Severe"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Perpetrator often has healthcare knowledge"
+  ],
+  severitySpecifiers: [
+    "Single episode",
+    "Recurrent episodes"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Victims are usually young children, elderly, or disabled individuals.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Perpetrators are predominantly female (often the mother).",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Severe harm or death to the victim.",
+  clinicalNotes: "Requires immediate child/adult protection involvement.",
+  relatedDisorders: [
+    "6D30"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D3Z",
+  disorderName: "Factitious disorders, unspecified",
+  category: "Factitious disorders",
+  description: "Symptoms of a factitious disorder are present, but do not meet full criteria or there is insufficient information.",
+  essentialFeatures: [
+    "Falsification of symptoms without external reward"
+  ],
+  boundaryWithNormality: "Pathological deception.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+    icdCode: '6D50',
+    disorderName: 'Paraphilic disorder involving non-consenting individuals',
+    category: 'Mental, behavioural or neurodevelopmental disorders',
+    description: 'Expanded specifier or diagnosis for 6D50 - Paraphilic disorder involving non-consenting individuals.',
+    essentialFeatures: [],
+    boundaryWithNormality: 'N/A',
+    diagnosticRequirements: {
+      required: [],
+      supporting: [],
+      exclusions: [],
+      minRequired: 0,
+      minSupporting: 0,
+      minDurationDays: 0,
+      durationLabel: 'Variable',
+      minSeverity: 1,
+      severityLabel: 'Mild'
+    },
+    differentialDiagnoses: [],
+    associatedFeatures: [],
+    severitySpecifiers: [],
+    courseSpecifiers: [],
+    developmentalPresentation: 'Variable',
+    culturalConsiderations: 'Variable',
+    genderRelatedFeatures: 'Variable',
+    ageRelatedFeatures: 'Variable',
+    functionalImpact: 'Variable',
+    clinicalNotes: 'Expanded automatically based on complete hospital code list.',
+    relatedDisorders: [],
+    references: ['ICD-11 MMS 2024']
+  },
+  {
+    icdCode: '6D50.0',
+    disorderName: 'Exhibitionistic disorder',
+    category: 'Mental, behavioural or neurodevelopmental disorders',
+    description: 'Expanded specifier or diagnosis for 6D50.0 - Exhibitionistic disorder.',
+    essentialFeatures: [],
+    boundaryWithNormality: 'N/A',
+    diagnosticRequirements: {
+      required: [],
+      supporting: [],
+      exclusions: [],
+      minRequired: 0,
+      minSupporting: 0,
+      minDurationDays: 0,
+      durationLabel: 'Variable',
+      minSeverity: 1,
+      severityLabel: 'Mild'
+    },
+    differentialDiagnoses: [],
+    associatedFeatures: [],
+    severitySpecifiers: [],
+    courseSpecifiers: [],
+    developmentalPresentation: 'Variable',
+    culturalConsiderations: 'Variable',
+    genderRelatedFeatures: 'Variable',
+    ageRelatedFeatures: 'Variable',
+    functionalImpact: 'Variable',
+    clinicalNotes: 'Expanded automatically based on complete hospital code list.',
+    relatedDisorders: [],
+    references: ['ICD-11 MMS 2024']
+  },
+  {
+    icdCode: '6D50.1',
+    disorderName: 'Voyeuristic disorder',
+    category: 'Mental, behavioural or neurodevelopmental disorders',
+    description: 'Expanded specifier or diagnosis for 6D50.1 - Voyeuristic disorder.',
+    essentialFeatures: [],
+    boundaryWithNormality: 'N/A',
+    diagnosticRequirements: {
+      required: [],
+      supporting: [],
+      exclusions: [],
+      minRequired: 0,
+      minSupporting: 0,
+      minDurationDays: 0,
+      durationLabel: 'Variable',
+      minSeverity: 1,
+      severityLabel: 'Mild'
+    },
+    differentialDiagnoses: [],
+    associatedFeatures: [],
+    severitySpecifiers: [],
+    courseSpecifiers: [],
+    developmentalPresentation: 'Variable',
+    culturalConsiderations: 'Variable',
+    genderRelatedFeatures: 'Variable',
+    ageRelatedFeatures: 'Variable',
+    functionalImpact: 'Variable',
+    clinicalNotes: 'Expanded automatically based on complete hospital code list.',
+    relatedDisorders: [],
+    references: ['ICD-11 MMS 2024']
+  },
+  {
+    icdCode: '6D50.2',
+    disorderName: 'Pedophilic disorder',
+    category: 'Mental, behavioural or neurodevelopmental disorders',
+    description: 'Expanded specifier or diagnosis for 6D50.2 - Pedophilic disorder.',
+    essentialFeatures: [],
+    boundaryWithNormality: 'N/A',
+    diagnosticRequirements: {
+      required: [],
+      supporting: [],
+      exclusions: [],
+      minRequired: 0,
+      minSupporting: 0,
+      minDurationDays: 0,
+      durationLabel: 'Variable',
+      minSeverity: 1,
+      severityLabel: 'Mild'
+    },
+    differentialDiagnoses: [],
+    associatedFeatures: [],
+    severitySpecifiers: [],
+    courseSpecifiers: [],
+    developmentalPresentation: 'Variable',
+    culturalConsiderations: 'Variable',
+    genderRelatedFeatures: 'Variable',
+    ageRelatedFeatures: 'Variable',
+    functionalImpact: 'Variable',
+    clinicalNotes: 'Expanded automatically based on complete hospital code list.',
+    relatedDisorders: [],
+    references: ['ICD-11 MMS 2024']
+  },
+  {
+    icdCode: '6D50.3',
+    disorderName: 'Coercive sexual sadism disorder',
+    category: 'Mental, behavioural or neurodevelopmental disorders',
+    description: 'Expanded specifier or diagnosis for 6D50.3 - Coercive sexual sadism disorder.',
+    essentialFeatures: [],
+    boundaryWithNormality: 'N/A',
+    diagnosticRequirements: {
+      required: [],
+      supporting: [],
+      exclusions: [],
+      minRequired: 0,
+      minSupporting: 0,
+      minDurationDays: 0,
+      durationLabel: 'Variable',
+      minSeverity: 1,
+      severityLabel: 'Mild'
+    },
+    differentialDiagnoses: [],
+    associatedFeatures: [],
+    severitySpecifiers: [],
+    courseSpecifiers: [],
+    developmentalPresentation: 'Variable',
+    culturalConsiderations: 'Variable',
+    genderRelatedFeatures: 'Variable',
+    ageRelatedFeatures: 'Variable',
+    functionalImpact: 'Variable',
+    clinicalNotes: 'Expanded automatically based on complete hospital code list.',
+    relatedDisorders: [],
+    references: ['ICD-11 MMS 2024']
+  },
+  {
+    icdCode: '6D50.4',
+    disorderName: 'Frotteuristic disorder',
+    category: 'Mental, behavioural or neurodevelopmental disorders',
+    description: 'Expanded specifier or diagnosis for 6D50.4 - Frotteuristic disorder.',
+    essentialFeatures: [],
+    boundaryWithNormality: 'N/A',
+    diagnosticRequirements: {
+      required: [],
+      supporting: [],
+      exclusions: [],
+      minRequired: 0,
+      minSupporting: 0,
+      minDurationDays: 0,
+      durationLabel: 'Variable',
+      minSeverity: 1,
+      severityLabel: 'Mild'
+    },
+    differentialDiagnoses: [],
+    associatedFeatures: [],
+    severitySpecifiers: [],
+    courseSpecifiers: [],
+    developmentalPresentation: 'Variable',
+    culturalConsiderations: 'Variable',
+    genderRelatedFeatures: 'Variable',
+    ageRelatedFeatures: 'Variable',
+    functionalImpact: 'Variable',
+    clinicalNotes: 'Expanded automatically based on complete hospital code list.',
+    relatedDisorders: [],
+    references: ['ICD-11 MMS 2024']
+  },
+  {
+  icdCode: "6D51",
+  disorderName: "Paraphilic disorder involving solitary behaviour or consenting individuals",
+  category: "Paraphilic disorders",
+  description: "Paraphilic disorder involving solitary behaviour or consenting individuals that causes marked distress or involves significant risk of injury or death.",
+  essentialFeatures: [
+    "Atypical sexual arousal pattern",
+    "Involves solitary behaviour or consenting adults",
+    "Causes marked distress or significant risk of harm"
+  ],
+  boundaryWithNormality: "Consensual atypical interests without distress or significant harm are not a disorder.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D51.0",
+  disorderName: "Fetishistic disorder",
+  category: "Paraphilic disorders",
+  description: "A persistent, intense atypical sexual arousal pattern involving the use of non-living objects (e.g., shoes, undergarments) or a highly specific focus on non-genital body parts.",
+  essentialFeatures: [
+    "Arousal from non-living objects or non-genital body parts",
+    "Causes marked distress or impairment"
+  ],
+  boundaryWithNormality: "Use of fetishes that does not cause distress or impairment is not a disorder.",
+  diagnosticRequirements: {
+    required: [
+      "Arousal from fetish object/body part",
+      "Marked distress or impairment"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Usually begins in adolescence.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Almost exclusively in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Distress, relationship issues.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D51.1",
+  disorderName: "Fetishistic transvestic disorder",
+  category: "Paraphilic disorders",
+  description: "A persistent, intense atypical sexual arousal pattern involving cross-dressing.",
+  essentialFeatures: [
+    "Arousal from cross-dressing",
+    "Causes marked distress or impairment"
+  ],
+  boundaryWithNormality: "Cross-dressing for gender expression without sexual arousal/distress is not this disorder (see Gender Incongruence).",
+  diagnosticRequirements: {
+    required: [
+      "Arousal from cross-dressing",
+      "Marked distress or impairment"
+    ],
+    supporting: [],
+    exclusions: [
+      "Gender incongruence"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Usually begins in childhood or adolescence.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Almost exclusively in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Distress, shame.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D51.2",
+  disorderName: "Other paraphilic disorder involving consenting individuals",
+  category: "Paraphilic disorders",
+  description: "Another specified paraphilic disorder involving solitary behaviour or consenting adults that causes distress or risk of harm.",
+  essentialFeatures: [
+    "Atypical arousal pattern",
+    "Distress or risk of harm"
+  ],
+  boundaryWithNormality: "Requires distress or harm.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D5Y",
+  disorderName: "Other specified paraphilic disorder",
+  category: "Paraphilic disorders",
+  description: "Symptoms of a paraphilic disorder that cause marked distress or impairment, but do not meet the full criteria for a specific paraphilic disorder.",
+  essentialFeatures: [
+    "Atypical arousal pattern causing distress/impairment"
+  ],
+  boundaryWithNormality: "Requires distress or impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D5Z",
+  disorderName: "Paraphilic disorder, unspecified",
+  category: "Paraphilic disorders",
+  description: "Symptoms of a paraphilic disorder are present but insufficient information is available.",
+  essentialFeatures: [
+    "Atypical arousal pattern causing distress/impairment"
+  ],
+  boundaryWithNormality: "Requires distress or impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D70",
+  disorderName: "Enuresis",
+  category: "Elimination disorders",
+  description: "Repeated voiding of urine into clothes or bed, whether involuntary or intentional, occurring at an age when continence is expected.",
+  essentialFeatures: [
+    "Repeated voiding of urine into inappropriate places",
+    "Chronological age is at least 5 years (or equivalent developmental level)"
+  ],
+  boundaryWithNormality: "Bedwetting is common in early childhood; diagnosis requires developmental age of at least 5 years and specific frequency.",
+  diagnosticRequirements: {
+    required: [
+      "Repeated enuresis",
+      "Age ≥ 5"
+    ],
+    supporting: [],
+    exclusions: [
+      "Due to a medical condition (e.g., UTI, diabetes)",
+      "Due to a substance"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "≥2 times/week for 3 months, or clinically significant distress",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Delayed toilet training",
+    "Psychosocial stress"
+  ],
+  severitySpecifiers: [
+    "Nocturnal only",
+    "Diurnal only",
+    "Nocturnal and diurnal"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Typically diagnosed in childhood.",
+  culturalConsiderations: "Toilet training expectations vary.",
+  genderRelatedFeatures: "Nocturnal more common in males.",
+  ageRelatedFeatures: "Often resolves by adolescence.",
+  functionalImpact: "Social stigma, distress.",
+  clinicalNotes: "Rule out medical causes first.",
+  relatedDisorders: [
+    "6D71"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D71",
+  disorderName: "Encopresis",
+  category: "Elimination disorders",
+  description: "Repeated passage of faeces into inappropriate places (e.g., clothing, floor), whether involuntary or intentional, occurring at an age when bowel control is expected.",
+  essentialFeatures: [
+    "Repeated passage of faeces into inappropriate places",
+    "Chronological age is at least 4 years (or equivalent developmental level)"
+  ],
+  boundaryWithNormality: "Diagnosis requires developmental age of at least 4 years.",
+  diagnosticRequirements: {
+    required: [
+      "Repeated encopresis",
+      "Age ≥ 4"
+    ],
+    supporting: [
+      "Constipation with overflow incontinence"
+    ],
+    exclusions: [
+      "Due to a medical condition (other than constipation)",
+      "Due to a substance"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "≥1 event/month for 3 months",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Constipation",
+    "Oppositional behaviour",
+    "Painful defecation"
+  ],
+  severitySpecifiers: [
+    "With constipation and overflow incontinence",
+    "Without constipation and overflow incontinence"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Typically diagnosed in childhood.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More common in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Social stigma, distress.",
+  clinicalNotes: "Most cases involve constipation and require medical/behavioural management combined.",
+  relatedDisorders: [
+    "6D70"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D80",
+  disorderName: "Sleep-wake disorder",
+  category: "Sleep-wake disorders",
+  description: "Conditions characterised by difficulties initiating or maintaining sleep, or excessive sleepiness, which cause clinically significant distress or impairment.",
+  essentialFeatures: [
+    "Sleep-related difficulties",
+    "Causes distress or impairment"
+  ],
+  boundaryWithNormality: "Transient sleep issues due to acute stress are normal.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D80.0",
+  disorderName: "Insomnia disorder",
+  category: "Sleep-wake disorders",
+  description: "A frequent and persistent difficulty initiating or maintaining sleep, or poor quality sleep, that occurs despite adequate opportunity and circumstances for sleep.",
+  essentialFeatures: [
+    "Difficulty initiating/maintaining sleep",
+    "Occurs despite adequate opportunity",
+    "Causes distress or impairment in daytime functioning"
+  ],
+  boundaryWithNormality: "Short-term insomnia is normal under stress. Diagnosis requires chronic pattern.",
+  diagnosticRequirements: {
+    required: [
+      "Difficulty initiating/maintaining sleep",
+      "Daytime impairment/distress",
+      "Adequate opportunity for sleep"
+    ],
+    supporting: [
+      "Fatigue",
+      "Mood disturbance",
+      "Cognitive impairment"
+    ],
+    exclusions: [
+      "Sleep disturbance due to lack of opportunity"
+    ],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "≥3 nights/week for ≥3 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Depression",
+    "Anxiety"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Increases with age.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More common in females.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Fatigue, poor concentration.",
+  clinicalNotes: "CBT-I is first-line treatment.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D80.1",
+  disorderName: "Hypersomnolence disorder",
+  category: "Sleep-wake disorders",
+  description: "Excessive daytime sleepiness or an irrepressible need to sleep during the wake period, or an excessively long main sleep episode, occurring despite adequate sleep opportunity.",
+  essentialFeatures: [
+    "Excessive daytime sleepiness",
+    "Not due to another sleep disorder (e.g., narcolepsy, sleep apnoea)"
+  ],
+  boundaryWithNormality: "Must not be due to simple sleep deprivation.",
+  diagnosticRequirements: {
+    required: [
+      "Excessive sleepiness despite adequate sleep"
+    ],
+    supporting: [
+      "Difficulty waking up fully (sleep inertia)"
+    ],
+    exclusions: [
+      "Narcolepsy",
+      "Obstructive sleep apnoea"
+    ],
+    minRequired: 1,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "≥3 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Usually begins in adolescence or early adulthood.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Risk of accidents, occupational issues.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D80.2",
+  disorderName: "Circadian rhythm sleep-wake disorder",
+  category: "Sleep-wake disorders",
+  description: "A persistent or recurrent pattern of sleep disturbance due primarily to an alteration of the circadian timing system or a misalignment between the endogenous circadian rhythm and the sleep-wake schedule required by an individual’s environment.",
+  essentialFeatures: [
+    "Misalignment of sleep-wake schedule",
+    "Leads to insomnia or excessive sleepiness"
+  ],
+  boundaryWithNormality: "Normal jet lag is transient.",
+  diagnosticRequirements: {
+    required: [
+      "Circadian misalignment",
+      "Insomnia/hypersomnolence"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "Persistent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [
+    "Delayed sleep phase",
+    "Advanced sleep phase",
+    "Irregular sleep-wake rhythm",
+    "Non-24-hour sleep-wake rhythm",
+    "Shift work type"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Delayed phase common in adolescents.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Social/occupational impairment.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D81",
+  disorderName: "Parasomnia",
+  category: "Sleep-wake disorders",
+  description: "Disorders characterised by abnormal behavioural, experiential, or physiological events occurring in association with sleep, specific sleep stages, or sleep-wake transitions.",
+  essentialFeatures: [
+    "Abnormal events during sleep/transitions"
+  ],
+  boundaryWithNormality: "Occasional sleep talking or hypnic jerks are normal.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D81.0",
+  disorderName: "Nightmare disorder",
+  category: "Sleep-wake disorders",
+  description: "Repeated occurrences of extended, extremely dysphoric, and well-remembered dreams that usually involve efforts to avoid threats to survival, security, or physical integrity.",
+  essentialFeatures: [
+    "Recurrent, highly dysphoric dreams",
+    "Upon awakening, individual rapidly becomes oriented and alert"
+  ],
+  boundaryWithNormality: "Occasional nightmares are normal.",
+  diagnosticRequirements: {
+    required: [
+      "Recurrent nightmares",
+      "Rapid orientation on awakening"
+    ],
+    supporting: [],
+    exclusions: [
+      "Due to a substance or medication"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Recurrent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "PTSD"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Common in childhood.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More reported in females.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Distress, sleep avoidance.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D81.1",
+  disorderName: "Sleep terror disorder",
+  category: "Sleep-wake disorders",
+  description: "Recurrent episodes of abrupt terror arousals from sleep, usually beginning with a panicky scream. There is intense fear and signs of autonomic arousal during each episode.",
+  essentialFeatures: [
+    "Abrupt terror arousals",
+    "Relative unresponsiveness to comforting",
+    "Amnesia for the episode"
+  ],
+  boundaryWithNormality: "Must be recurrent and cause significant distress/impairment.",
+  diagnosticRequirements: {
+    required: [
+      "Recurrent terror arousals",
+      "Unresponsiveness",
+      "Amnesia"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Recurrent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Common in children; usually resolves by adolescence.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Distress for family.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D81.2",
+  disorderName: "Sleepwalking disorder",
+  category: "Sleep-wake disorders",
+  description: "Repeated episodes of rising from bed during sleep and walking about.",
+  essentialFeatures: [
+    "Recurrent sleepwalking",
+    "Blank, staring face",
+    "Relatively unresponsive",
+    "Amnesia for the episode"
+  ],
+  boundaryWithNormality: "Must cause distress or significant risk of harm.",
+  diagnosticRequirements: {
+    required: [
+      "Recurrent sleepwalking",
+      "Unresponsiveness/amnesia"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Recurrent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Common in children.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Risk of injury.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D82",
+  disorderName: "Sleep-related movement disorder",
+  category: "Sleep-wake disorders",
+  description: "Relatively simple, usually stereotyped movements that disturb sleep or its onset.",
+  essentialFeatures: [
+    "Movements during sleep causing disturbance"
+  ],
+  boundaryWithNormality: "Must cause disturbance or impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D82.0",
+  disorderName: "Restless legs syndrome",
+  category: "Sleep-wake disorders",
+  description: "An urge to move the legs, usually accompanied or caused by uncomfortable sensations in the legs, beginning or worsening during rest and partially or totally relieved by movement.",
+  essentialFeatures: [
+    "Urge to move legs",
+    "Worsens during rest/evening",
+    "Relieved by movement"
+  ],
+  boundaryWithNormality: "Normal leg cramps are painful, not an urge to move.",
+  diagnosticRequirements: {
+    required: [
+      "Urge to move legs",
+      "Worse at rest/evening",
+      "Relieved by movement"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 3,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "≥3 times/week for 3 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Iron deficiency"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Increases with age.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More common in females.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Sleep onset insomnia.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D82.1",
+  disorderName: "Sleep bruxism",
+  category: "Sleep-wake disorders",
+  description: "Repeated clenching or grinding of the teeth during sleep.",
+  essentialFeatures: [
+    "Tooth grinding/clenching during sleep",
+    "Causes tooth wear or jaw pain"
+  ],
+  boundaryWithNormality: "Occasional grinding is normal.",
+  diagnosticRequirements: {
+    required: [
+      "Tooth grinding",
+      "Clinical consequences (wear, pain, sounds)"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Recurrent",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Common in children and young adults.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Dental damage, TMJ pain.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D82.2",
+  disorderName: "Periodic limb movement disorder",
+  category: "Sleep-wake disorders",
+  description: "Repeated, highly stereotyped limb movements during sleep that cause clinical sleep disturbance.",
+  essentialFeatures: [
+    "Periodic limb movements during sleep",
+    "Clinical sleep disturbance"
+  ],
+  boundaryWithNormality: "Must cause disturbance.",
+  diagnosticRequirements: {
+    required: [
+      "PLMS on polysomnography",
+      "Sleep disturbance"
+    ],
+    supporting: [],
+    exclusions: [
+      "Restless legs syndrome"
+    ],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Recurrent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D83",
+  disorderName: "Narcolepsy",
+  category: "Sleep-wake disorders",
+  description: "Recurrent periods of an irrepressible need to sleep, lapsing into sleep, or napping occurring within the same day, typically accompanied by cataplexy and/or hypocretin deficiency.",
+  essentialFeatures: [
+    "Irrepressible need to sleep/sleep attacks",
+    "Cataplexy (in Type 1)"
+  ],
+  boundaryWithNormality: "Distinct from simple sleep deprivation.",
+  diagnosticRequirements: {
+    required: [
+      "Irrepressible sleep need"
+    ],
+    supporting: [
+      "Cataplexy",
+      "Hypnagogic hallucinations",
+      "Sleep paralysis"
+    ],
+    exclusions: [],
+    minRequired: 1,
+    minSupporting: 0,
+    minDurationDays: 90,
+    durationLabel: "≥3 months",
+    minSeverity: 3,
+    severityLabel: "Severe"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [
+    "Type 1 (with cataplexy/hypocretin deficiency)",
+    "Type 2"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Typically begins in adolescence or early adulthood.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Severe occupational and safety risks.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D84",
+  disorderName: "Breathing-related sleep disorder",
+  category: "Sleep-wake disorders",
+  description: "Sleep disruption leading to excessive sleepiness or insomnia that is due to a sleep-related breathing condition.",
+  essentialFeatures: [
+    "Sleep-related breathing issues",
+    "Sleepiness or insomnia"
+  ],
+  boundaryWithNormality: "Simple snoring without apnoea/hypopnoea or daytime symptoms is not a disorder.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D84.0",
+  disorderName: "Obstructive sleep apnoea",
+  category: "Sleep-wake disorders",
+  description: "Repeated episodes of upper airway obstruction during sleep.",
+  essentialFeatures: [
+    "Apnoeas/hypopnoeas on polysomnography",
+    "Daytime sleepiness or unrefreshing sleep"
+  ],
+  boundaryWithNormality: "Requires minimum number of events per hour.",
+  diagnosticRequirements: {
+    required: [
+      "Apnoeas/hypopnoeas",
+      "Daytime symptoms OR high AHI"
+    ],
+    supporting: [
+      "Loud snoring",
+      "Witnessed apnoeas"
+    ],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Persistent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Obesity",
+    "Hypertension"
+  ],
+  severitySpecifiers: [
+    "Mild",
+    "Moderate",
+    "Severe"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Increases with age.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "More common in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Cardiovascular risk, fatigue.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D84.1",
+  disorderName: "Central sleep apnoea",
+  category: "Sleep-wake disorders",
+  description: "Repeated episodes of apnoea and hypopnoea during sleep caused by variability in respiratory effort, without evidence of airway obstruction.",
+  essentialFeatures: [
+    "Central apnoeas on polysomnography"
+  ],
+  boundaryWithNormality: "Pathological by definition.",
+  diagnosticRequirements: {
+    required: [
+      "Central apnoeas"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 1,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Persistent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Heart failure",
+    "Opioid use"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Fatigue, poor sleep.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D84.2",
+  disorderName: "Sleep-related hypoventilation",
+  category: "Sleep-wake disorders",
+  description: "Episodes of decreased respiration associated with elevated CO2 levels during sleep.",
+  essentialFeatures: [
+    "Hypoventilation during sleep"
+  ],
+  boundaryWithNormality: "Pathological by definition.",
+  diagnosticRequirements: {
+    required: [
+      "Hypoventilation"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 1,
+    minSupporting: 0,
+    minDurationDays: 30,
+    durationLabel: "Persistent",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Obesity",
+    "Neuromuscular disorders"
+  ],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D8Y",
+  disorderName: "Other specified sleep-wake disorder",
+  category: "Sleep-wake disorders",
+  description: "Symptoms of a sleep-wake disorder causing distress but not meeting full criteria.",
+  essentialFeatures: [
+    "Sleep disturbance causing impairment"
+  ],
+  boundaryWithNormality: "Requires impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6D8Z",
+  disorderName: "Sleep-wake disorder, unspecified",
+  category: "Sleep-wake disorders",
+  description: "Unspecified sleep-wake disorder.",
+  essentialFeatures: [
+    "Sleep disturbance causing impairment"
+  ],
+  boundaryWithNormality: "Requires impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6E40",
+  disorderName: "Premature ejaculation",
+  category: "Sexual dysfunctions",
+  description: "A persistent or recurrent pattern of ejaculation occurring during partnered sexual activity within approximately 1 minute following vaginal penetration or before the individual wishes it.",
+  essentialFeatures: [
+    "Early ejaculation",
+    "Causes distress"
+  ],
+  boundaryWithNormality: "Occasional early ejaculation is normal.",
+  diagnosticRequirements: {
+    required: [
+      "Early ejaculation",
+      "Distress"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [
+    "Anxiety"
+  ],
+  severitySpecifiers: [
+    "Lifelong",
+    "Acquired",
+    "Generalized",
+    "Situational"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Males only.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Relationship distress.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6E41",
+  disorderName: "Delayed ejaculation",
+  category: "Sexual dysfunctions",
+  description: "A persistent or recurrent inability to achieve ejaculation, or marked delay in achieving ejaculation, during partnered sexual activity.",
+  essentialFeatures: [
+    "Delayed or absent ejaculation",
+    "Causes distress"
+  ],
+  boundaryWithNormality: "Occasional delay is normal.",
+  diagnosticRequirements: {
+    required: [
+      "Delayed/absent ejaculation",
+      "Distress"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [
+    "Lifelong",
+    "Acquired",
+    "Generalized",
+    "Situational"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Males only.",
+  ageRelatedFeatures: "Can increase with age.",
+  functionalImpact: "Relationship distress.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+},
+  {
+  icdCode: "6E42",
+  disorderName: "Erectile dysfunction",
+  category: "Sexual dysfunctions",
+  description: "A persistent or recurrent inability to attain or maintain a penile erection until completion of the sexual activity.",
+  essentialFeatures: [
+    "Difficulty obtaining/maintaining erection",
+    "Causes distress"
+  ],
+  boundaryWithNormality: "Occasional difficulty is normal.",
+  diagnosticRequirements: {
+    required: [
+      "Erectile difficulty",
+      "Distress"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 1,
+    severityLabel: "Mild"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [
+    "Lifelong",
+    "Acquired",
+    "Generalized",
+    "Situational"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Males only.",
+  ageRelatedFeatures: "Increases with age.",
+  functionalImpact: "Distress, relationship issues.",
+  clinicalNotes: "Rule out medical causes.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D10.Z",
+  disorderName: "Personality disorder, unspecified severity",
+  category: "Personality disorders and related traits",
+  description: "Meets criteria for personality disorder, but severity is unspecified.",
+  essentialFeatures: [
+    "Meets criteria for Personality Disorder"
+  ],
+  boundaryWithNormality: "Clinically significant impairment.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [
+    "6D10"
+  ],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32",
+  disorderName: "Paraphilic disorders",
+  category: "Paraphilic disorders",
+  description: "Conditions characterised by persistent and intense atypical sexual arousal patterns, manifested by sexual thoughts, fantasies, urges, or behaviours, which involve non-consenting individuals, cause significant distress, or entail significant risk of injury or death.",
+  essentialFeatures: [
+    "Atypical sexual arousal pattern",
+    "Involves non-consenting individuals, distress, or risk of harm"
+  ],
+  boundaryWithNormality: "Atypical sexual interests (paraphilias) are not disorders unless they cause distress/impairment, involve non-consenting parties, or risk severe harm.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "Parent category.",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.0",
+  disorderName: "Exhibitionistic disorder",
+  category: "Paraphilic disorders",
+  description: "A persistent, intense atypical sexual arousal pattern involving the exposure of one’s genitals to an unsuspecting or non-consenting individual.",
+  essentialFeatures: [
+    "Arousal from exposing genitals to non-consenting persons",
+    "Has acted on these urges or is markedly distressed by them"
+  ],
+  boundaryWithNormality: "Consensual exposure within a willing relationship is not a disorder.",
+  diagnosticRequirements: {
+    required: [
+      "Arousal from exposing to non-consenting person",
+      "Acting on urges OR marked distress"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Usually begins in adolescence or early adulthood.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Almost exclusively diagnosed in males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Legal consequences, distress.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.1",
+  disorderName: "Voyeuristic disorder",
+  category: "Paraphilic disorders",
+  description: "A persistent, intense atypical sexual arousal pattern involving observing an unsuspecting individual who is naked, in the process of disrobing, or engaging in sexual activity.",
+  essentialFeatures: [
+    "Arousal from observing unsuspecting/non-consenting persons",
+    "Has acted on these urges or is markedly distressed by them"
+  ],
+  boundaryWithNormality: "Consensual observation (e.g., pornography, willing partners) is not a disorder.",
+  diagnosticRequirements: {
+    required: [
+      "Arousal from observing unsuspecting person",
+      "Acting on urges OR marked distress"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Usually begins in adolescence.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Predominantly diagnosed in males.",
+  ageRelatedFeatures: "Must be at least 18 years old to be diagnosed.",
+  functionalImpact: "Legal issues.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.2",
+  disorderName: "Pedophilic disorder",
+  category: "Paraphilic disorders",
+  description: "A persistent, intense atypical sexual arousal pattern involving sexual attraction to prepubescent children (generally age 13 or younger).",
+  essentialFeatures: [
+    "Primary or exclusive sexual attraction to prepubescent children",
+    "Has acted on these urges or is markedly distressed by them"
+  ],
+  boundaryWithNormality: "Pathological by definition.",
+  diagnosticRequirements: {
+    required: [
+      "Attraction to prepubescent children",
+      "Acting on urges OR marked distress"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 3,
+    severityLabel: "Severe"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [
+    "Exclusive",
+    "Non-exclusive"
+  ],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Predominantly males.",
+  ageRelatedFeatures: "Individual must be at least 16 and at least 5 years older than the targeted child.",
+  functionalImpact: "Severe legal and social consequences.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.3",
+  disorderName: "Coercive sexual sadism disorder",
+  category: "Paraphilic disorders",
+  description: "A persistent, intense atypical sexual arousal pattern involving the infliction of physical or psychological suffering (e.g., humiliation, terror) on a non-consenting person.",
+  essentialFeatures: [
+    "Arousal from inflicting suffering on a non-consenting person",
+    "Has acted on these urges"
+  ],
+  boundaryWithNormality: "Consensual BDSM practices among consenting adults are not a disorder.",
+  diagnosticRequirements: {
+    required: [
+      "Arousal from inflicting suffering",
+      "Involves non-consenting person"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 3,
+    severityLabel: "Severe"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Predominantly males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Severe harm to victims, legal consequences.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.4",
+  disorderName: "Frotteuristic disorder",
+  category: "Paraphilic disorders",
+  description: "A persistent, intense atypical sexual arousal pattern involving touching or rubbing against a non-consenting person.",
+  essentialFeatures: [
+    "Arousal from touching/rubbing against a non-consenting person",
+    "Has acted on these urges or is markedly distressed"
+  ],
+  boundaryWithNormality: "Accidental contact in crowded places lacks the intentional arousal component.",
+  diagnosticRequirements: {
+    required: [
+      "Arousal from rubbing against non-consenting person",
+      "Acting on urges OR marked distress"
+    ],
+    supporting: [],
+    exclusions: [],
+    minRequired: 2,
+    minSupporting: 0,
+    minDurationDays: 180,
+    durationLabel: "≥6 months",
+    minSeverity: 2,
+    severityLabel: "Moderate"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Usually begins in adolescence.",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Predominantly males.",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Legal consequences.",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.5",
+  disorderName: "Other specified paraphilic disorder involving non-consenting individuals",
+  category: "Paraphilic disorders",
+  description: "A paraphilic disorder involving non-consenting individuals that does not meet criteria for a specific paraphilic disorder.",
+  essentialFeatures: [
+    "Arousal pattern involving non-consenting individuals"
+  ],
+  boundaryWithNormality: "Requires non-consent.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.6",
+  disorderName: "Paraphilic disorder involving solitary behaviour or consenting individuals",
+  category: "Paraphilic disorders",
+  description: "A paraphilic disorder involving solitary behaviour or consenting individuals that causes significant distress or involves significant risk of injury or death (e.g., autoerotic asphyxia).",
+  essentialFeatures: [
+    "Atypical arousal pattern",
+    "Causes significant distress OR risk of severe injury/death"
+  ],
+  boundaryWithNormality: "Atypical sexual interests are not a disorder unless they cause distress or risk severe physical harm.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.Y",
+  disorderName: "Other specified paraphilic disorder",
+  category: "Paraphilic disorders",
+  description: "Other specified paraphilic disorder not covered by other categories.",
+  essentialFeatures: [
+    "Atypical arousal pattern causing distress/harm"
+  ],
+  boundaryWithNormality: "Requires distress or harm.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
+, {
+  icdCode: "6D32.Z",
+  disorderName: "Paraphilic disorder, unspecified",
+  category: "Paraphilic disorders",
+  description: "Unspecified paraphilic disorder.",
+  essentialFeatures: [
+    "Atypical arousal pattern causing distress/harm"
+  ],
+  boundaryWithNormality: "Requires distress or harm.",
+  diagnosticRequirements: {
+    required: [],
+    supporting: [],
+    exclusions: [],
+    minRequired: 0,
+    minSupporting: 0,
+    minDurationDays: 0,
+    durationLabel: "Variable",
+    minSeverity: 1,
+    severityLabel: "Variable"
+  },
+  differentialDiagnoses: [],
+  associatedFeatures: [],
+  severitySpecifiers: [],
+  courseSpecifiers: [],
+  developmentalPresentation: "Variable",
+  culturalConsiderations: "Variable",
+  genderRelatedFeatures: "Variable",
+  ageRelatedFeatures: "Variable",
+  functionalImpact: "Variable",
+  clinicalNotes: "",
+  relatedDisorders: [],
+  references: [
+    "ICD-11 MMS"
+  ]
+}
 ];
 
 export function getICD11Entry(code: string): ICD11KnowledgeEntry | undefined {

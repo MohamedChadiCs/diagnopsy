@@ -151,8 +151,7 @@ export const MOOD_DIAGNOSES: DiagnosisDefinition[] = [
     minSeverity: 3, severityLabel: 'Severe',
     differential: ['6A80', '6D10', '6A70'],
     specifiers: [],
-  }
-,
+  },
   {
     code: '6A60.0', name: 'Bipolar I Disorder – Current Manic Episode',
     dsm5Code: 'N/A', dsm5Name: 'N/A',

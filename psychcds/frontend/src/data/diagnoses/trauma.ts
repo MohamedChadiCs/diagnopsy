@@ -82,8 +82,7 @@ export const TRAUMA_DIAGNOSES: DiagnosisDefinition[] = [
     minSeverity: 2, severityLabel: 'Moderate',
     differential: ['6A70', '6B42', '6B00'],
     specifiers: [],
-  }
-,
+  },
   {
     code: '6B45', name: 'Complex PTSD',
     dsm5Code: 'N/A', dsm5Name: 'N/A',

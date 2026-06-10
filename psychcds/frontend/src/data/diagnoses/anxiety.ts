@@ -104,8 +104,7 @@ export const ANXIETY_DIAGNOSES: DiagnosisDefinition[] = [
     minSeverity: 2, severityLabel: 'Moderate',
     differential: ['6B04', '6A02', '6A00'],
     specifiers: [],
-  }
-,
+  },
   {
     code: '6B03', name: 'Specific Phobia',
     dsm5Code: 'N/A', dsm5Name: 'N/A',

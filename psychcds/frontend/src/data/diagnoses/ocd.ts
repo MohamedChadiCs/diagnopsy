@@ -2,31 +2,6 @@ import { DiagnosisDefinition } from '../../types';
 
 export const OCD_DIAGNOSES: DiagnosisDefinition[] = [
   {
-    code: '6B20', name: 'Obsessive-Compulsive Disorder',
-    dsm5Code: '300.3', dsm5Name: 'Obsessive-Compulsive Disorder',
-    description: 'Recurrent, time-consuming obsessions and/or compulsions occupying >1 hour/day, causing significant distress or functional impairment.',
-    required: ['obsessions'],
-    supporting: ['compulsions', 'excessiveWorry', 'restlessness', 'aggressiveBehavior', 'concentrationReduced', 'socialAnxiety', 'difficultyFallingAsleep'],
-    exclusions: [],
-    contradictory: ['euphoria', 'grandiosity'],
-    minRequired: 1, minSupporting: 1, minDurationDays: 30, durationLabel: '>1 hr/day for ≥1 month',
-    minSeverity: 2, severityLabel: 'Moderate',
-    differential: ['6B21', '6B00', '6A70'],
-    specifiers: ['With good/fair insight', 'With poor insight', 'With tic-related disorder'],
-  },
-  {
-    code: '6B21', name: 'Body Dysmorphic Disorder',
-    dsm5Code: '300.7', dsm5Name: 'Body Dysmorphic Disorder',
-    description: 'Preoccupation with perceived defects in physical appearance; repetitive behaviours causing significant distress.',
-    required: ['obsessions'],
-    supporting: ['socialAnxiety', 'socialWithdrawal', 'aggressiveBehavior', 'concentrationReduced', 'excessiveWorry'],
-    exclusions: [],
-    contradictory: [],
-    minRequired: 1, minSupporting: 2, minDurationDays: 30, durationLabel: '≥1 month',
-    minSeverity: 2, severityLabel: 'Moderate',
-    differential: ['6B20', '6B04', '6A70'],
-  },
-  {
     code: '6B24', name: 'Hoarding Disorder',
     dsm5Code: '300.3', dsm5Name: 'Hoarding Disorder',
     description: 'Persistent difficulty discarding or parting with possessions, regardless of their actual value, resulting in accumulation that congests living areas and substantially compromises their intended use.',
@@ -87,8 +62,7 @@ export const OCD_DIAGNOSES: DiagnosisDefinition[] = [
     minSeverity: 2, severityLabel: 'Moderate',
     differential: ['6B20', '6B21', '6B00'],
     specifiers: ['Care-seeking type', 'Care-avoidant type'],
-  }
-,
+  },
   {
     code: '6B22', name: 'Olfactory Reference Disorder',
     dsm5Code: 'N/A', dsm5Name: 'N/A',
